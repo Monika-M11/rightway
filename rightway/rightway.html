@@ -1,0 +1,7191 @@
+<html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rightway Services | FASTag &amp; GPS Solutions</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,300;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+:root{--accent:#0055DA;--mint:#0055DA;--teal:#0055DA;--cream:#F5FAFF;--gold:#0B3A91;--teal-dk:#003B8E;--teal-lt:#2A7BEF;--dark:#071A33;--body-bg:#F7FAFF;--text:#071A33;--muted:#4B627A;--border:rgba(0,85,218,0.18);--card-bg:rgba(255,255,255,0.8);--ss3:'Source Sans 3',sans-serif}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{background:var(--body-bg);color:var(--text);font-family:var(--ss3);font-weight:400;overflow-x:hidden}
+    ::-webkit-scrollbar{width:5px}
+    ::-webkit-scrollbar-thumb{background:var(--teal);border-radius:3px}
+    a{text-decoration:none}
+    .nav-wrap{position:fixed;top:0;width:100%;z-index:999;background:rgba(255,255,255,0.94);backdrop-filter:blur(18px);border-bottom:2px solid var(--cream);box-shadow:0 2px 24px rgba(35,152,183,0.08)}
+    .brand-mark{width:42px;height:42px;border-radius:10px;background:linear-gradient(135deg,var(--teal),var(--mint));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.15rem;flex-shrink:0}
+    .brand-word{font-family:var(--ss3);font-size:1.55rem;font-weight:900;line-height:1;letter-spacing:-0.5px}
+    .brand-word .r{color:var(--teal)}
+    .brand-word .rest{color:var(--dark)}
+    .nav-link-c{font-family:var(--ss3);font-size:0.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)!important;padding:0.4rem 0.85rem!important;transition:color 0.2s}
+    .nav-link-c:hover{color:var(--teal)!important}
+    .btn-nav-cta{background:var(--teal);color:#fff;font-family:var(--ss3);font-size:0.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:none;border-radius:6px;padding:0.52rem 1.25rem;transition:background 0.2s,transform 0.15s}
+    .btn-nav-cta:hover{background:var(--teal-dk);color:#fff;transform:translateY(-1px)}
+    #hero{min-height:100vh;background:var(--dark);position:relative;overflow:hidden;display:flex;align-items:center;padding-top:84px}
+.hero-dot-grid{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(220,38,38,0.1) 1px,transparent 1px);background-size:42px 42px;pointer-events:none}
+    .hero-glow-a{position:absolute;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,rgba(122,218,165,0.14) 0%,transparent 65%);top:-160px;right:-120px;pointer-events:none}
+    .hero-glow-b{position:absolute;width:400px;height:400px;border-radius:50%;background:radial-gradient(circle,rgba(35,152,183,0.16) 0%,transparent 65%);bottom:60px;left:-100px;pointer-events:none}
+    @keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+    @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+    @keyframes blink{0%,100%{opacity:1}50%{opacity:0.2}}
+    @keyframes barAnim{from{width:28%}to{width:88%}}
+    @keyframes vPulse{0%{box-shadow:0 0 0 4px rgba(227,168,54,0.35)}50%{box-shadow:0 0 0 16px rgba(227,168,54,0)}100%{box-shadow:0 0 0 4px rgba(227,168,54,0.35)}}
+    .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-family:var(--ss3);font-size:0.7rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--mint);border:1px solid rgba(122,218,165,0.35);border-radius:50px;padding:0.28rem 1rem;margin-bottom:1.6rem;animation:fadeDown 0.6s ease both}
+    .hero-eyebrow .pulse{width:7px;height:7px;border-radius:50%;background:var(--mint);animation:blink 1.4s infinite}
+    .hero-h1{font-family:var(--ss3);font-size:clamp(3.4rem,8.5vw,7.2rem);font-weight:900;line-height:0.93;letter-spacing:-2px;color:#fff;animation:fadeUp 0.7s ease 0.1s both}
+    .hero-h1 .c-mint{color:var(--mint)}
+    .hero-h1 .c-gold{color:var(--gold)}
+    .hero-sub{font-family:var(--ss3);font-size:1.08rem;font-weight:300;color:rgba(236,235,187,0.72);max-width:470px;line-height:1.82;animation:fadeUp 0.7s ease 0.22s both}
+    .hero-actions{animation:fadeUp 0.7s ease 0.36s both}
+    .btn-primary-main{display:inline-block;background:linear-gradient(135deg,var(--mint),var(--teal));color:var(--dark);font-family:var(--ss3);font-size:0.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:none;border-radius:8px;padding:0.92rem 2.1rem;transition:all 0.22s;box-shadow:0 8px 32px rgba(122,218,165,0.28)}
+    .btn-primary-main:hover{color:var(--dark);transform:translateY(-3px);box-shadow:0 16px 42px rgba(122,218,165,0.38)}
+    .btn-ghost-main{display:inline-block;background:transparent;border:1.5px solid rgba(236,235,187,0.32);color:var(--cream);font-family:var(--ss3);font-size:0.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;border-radius:8px;padding:0.92rem 2.1rem;transition:all 0.22s}
+    .btn-ghost-main:hover{color:var(--gold);border-color:var(--gold)}
+    .hero-cards{animation:fadeIn 1.1s ease 0.42s both}
+    .hcard{background:rgba(255,255,255,0.055);border:1px solid rgba(122,218,165,0.18);backdrop-filter:blur(14px);border-radius:16px;padding:1.5rem;position:relative;overflow:hidden}
+    .hcard::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--mint),var(--teal))}
+    .hcard-label{font-family:var(--ss3);font-size:0.6rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--mint);margin-bottom:0.5rem}
+    .hcard-val{font-family:var(--ss3);font-size:1.85rem;font-weight:900;color:#fff;line-height:1}
+    .hcard-sub{font-family:var(--ss3);font-size:0.6rem;font-weight:300;color:rgba(255,255,255,0.38);margin-top:0.35rem}
+    .hcard-bar{height:3px;background:rgba(255,255,255,0.1);border-radius:2px;margin-top:0.85rem;overflow:hidden}
+    .hcard-bar-fill{height:100%;border-radius:2px;background:linear-gradient(90deg,var(--mint),var(--gold));animation:barAnim 2.8s ease infinite alternate}
+    .live-badge{display:inline-flex;align-items:center;gap:5px;background:rgba(122,218,165,0.14);border:1px solid rgba(122,218,165,0.3);border-radius:50px;padding:0.18rem 0.65rem;font-family:var(--ss3);font-size:0.58rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--mint)}
+    .live-dot{width:5px;height:5px;border-radius:50%;background:var(--mint);animation:blink 1.2s infinite}
+    .hero-wave{position:absolute;bottom:0;left:0;right:0;height:110px;pointer-events:none}
+    .stats-band{background:var(--teal)}
+    .stat-unit{padding:2.2rem 1.5rem;text-align:center;border-right:1px solid rgba(255,255,255,0.15)}
+    .stat-unit:last-child{border-right:none}
+    .stat-num{font-family:var(--ss3);font-size:2.85rem;font-weight:900;color:var(--cream);line-height:1}
+    .stat-lbl{font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(255,255,255,0.58);margin-top:0.28rem}
+    .s-eyebrow{display:block;font-family:var(--ss3);font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--teal);margin-bottom:0.55rem}
+.s-title{font-family:var(--ss3);font-size:clamp(2.2rem,4.6vw,3.5rem);font-weight:900;color:#fff;line-height:1.0}
+    .s-title .ht{color:var(--teal)}
+    .s-title .hg{color:var(--gold)}
+    .s-title .hm{color:var(--mint)}
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity 0.65s ease,transform 0.65s ease}
+    .reveal.vis{opacity:1;transform:none}
+    #services{background:var(--body-bg);padding:100px 0}
+    .svc-card{background:var(--card-bg);border:1.5px solid var(--border);border-radius:16px;padding:2rem;height:100%;position:relative;overflow:hidden;transition:transform 0.3s,border-color 0.3s,box-shadow 0.3s}
+    .svc-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--mint));transform:scaleX(0);transform-origin:left;transition:transform 0.35s}
+    .svc-card:hover{border-color:var(--teal);transform:translateY(-7px);box-shadow:0 22px 55px rgba(35,152,183,0.13)}
+    .svc-card:hover::after{transform:scaleX(1)}
+    .svc-icon{width:58px;height:58px;background:linear-gradient(135deg,rgba(35,152,183,0.1),rgba(122,218,165,0.13));border:1.5px solid rgba(35,152,183,0.22);border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--teal);margin-bottom:1.25rem;transition:all 0.3s}
+    .svc-card:hover .svc-icon{background:linear-gradient(135deg,var(--teal),var(--mint));color:#fff;border-color:transparent}
+    .svc-name{font-family:var(--ss3);font-size:1.25rem;font-weight:700;color:var(--dark);margin-bottom:0.7rem}
+    .svc-desc{font-size:0.9rem;font-weight:400;color:var(--muted);line-height:1.78;margin-bottom:1.2rem}
+    .chip{display:inline-block;font-family:var(--ss3);font-size:0.6rem;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;background:rgba(35,152,183,0.07);border:1px solid rgba(35,152,183,0.18);color:var(--teal-dk);border-radius:4px;padding:0.22rem 0.6rem;margin:0.18rem 0.15rem;transition:all 0.2s}
+    .svc-card:hover .chip{background:rgba(35,152,183,0.13);border-color:rgba(35,152,183,0.38)}
+    #fastag{background:var(--cream);padding:100px 0}
+    .ft-card{background:linear-gradient(140deg,var(--teal) 0%,var(--teal-dk) 100%);border-radius:22px;padding:2.6rem;position:relative;overflow:hidden;box-shadow:0 32px 80px rgba(35,152,183,0.32)}
+    .ft-card::before{content:'FASTAG';position:absolute;right:-18px;bottom:-28px;font-family:var(--ss3);font-size:7.5rem;font-weight:900;color:rgba(255,255,255,0.06);letter-spacing:5px;pointer-events:none}
+    .ft-top-stripe{position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--gold),var(--mint))}
+    .ft-emv{width:50px;height:38px;border-radius:7px;background:linear-gradient(135deg,#FFD700,#FFAA00);margin-bottom:2.2rem;box-shadow:inset 0 1px 3px rgba(255,255,255,0.45)}
+    .ft-plate{font-family:var(--ss3);font-size:0.78rem;font-weight:600;letter-spacing:3.5px;color:rgba(255,255,255,0.58)}
+    .ft-owner{font-family:var(--ss3);font-size:1.75rem;font-weight:900;color:#fff;letter-spacing:0.5px;margin:0.3rem 0 1.8rem}
+    .ft-row{display:flex;align-items:center;justify-content:space-between;padding:0.72rem 0;border-bottom:1px solid rgba(255,255,255,0.11)}
+    .ft-row:last-child{border-bottom:none}
+    .ft-key{font-family:var(--ss3);font-size:0.68rem;font-weight:600;text-transform:uppercase;letter-spacing:1px;color:rgba(255,255,255,0.52)}
+    .ft-val{font-family:var(--ss3);font-size:0.85rem;font-weight:600;color:#fff}
+    .badge-active{background:rgba(122,218,165,0.2);border:1px solid rgba(122,218,165,0.42);color:var(--mint);font-family:var(--ss3);font-size:0.58rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:0.22rem 0.65rem;border-radius:50px}
+    .ft-bullet{display:flex;gap:1rem;align-items:flex-start;padding:1rem 0;border-bottom:1px solid rgba(35,152,183,0.1)}
+    .ft-bullet:last-child{border-bottom:none}
+    .ft-bullet-icon{width:38px;height:38px;flex-shrink:0;border-radius:9px;background:var(--teal);display:flex;align-items:center;justify-content:center;color:#fff;font-size:1rem}
+    .ft-bullet-title{font-family:var(--ss3);font-size:1rem;font-weight:700;color:var(--dark);margin-bottom:0.2rem}
+    .ft-bullet-text{font-size:0.86rem;font-weight:400;color:var(--muted);line-height:1.65}
+    .mini-stat{background:var(--dark);border:1px solid rgba(122,218,165,0.15);border-radius:14px;padding:1.5rem;position:relative;overflow:hidden}
+    .mini-stat::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--mint),var(--teal))}
+    .mini-stat-label{font-family:var(--ss3);font-size:0.6rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--mint);margin-bottom:0.45rem}
+    .mini-stat-val{font-family:var(--ss3);font-size:2.1rem;font-weight:900;color:#fff;line-height:1}
+    .mini-stat-sub{font-family:var(--ss3);font-size:0.63rem;font-weight:400;margin-top:0.28rem}
+    #how{background:var(--dark);padding:100px 0}
+    .step-wrap{position:relative;display:flex;gap:1.6rem;padding-bottom:2.6rem}
+    .step-wrap::before{content:'';position:absolute;left:22px;top:50px;bottom:0;width:1px;background:linear-gradient(to bottom,rgba(122,218,165,0.45),transparent)}
+    .step-wrap:last-child::before{display:none}
+    .step-num{width:48px;height:48px;flex-shrink:0;border-radius:50%;background:rgba(122,218,165,0.1);border:1.5px solid var(--mint);display:flex;align-items:center;justify-content:center;font-family:var(--ss3);font-size:1.15rem;font-weight:900;color:var(--mint)}
+    .step-title{font-family:var(--ss3);font-size:1.2rem;font-weight:700;color:#fff;margin-bottom:0.38rem}
+    .step-desc{font-family:var(--ss3);font-size:0.9rem;font-weight:300;color:rgba(236,235,187,0.52);line-height:1.72}
+    .gps-panel{background:rgba(255,255,255,0.04);border:1px solid rgba(122,218,165,0.14);border-radius:18px;overflow:hidden}
+    .gps-header{background:rgba(0,0,0,0.32);padding:0.85rem 1.3rem;display:flex;align-items:center;gap:9px;border-bottom:1px solid rgba(122,218,165,0.1);font-family:var(--ss3);font-size:0.68rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--mint)}
+    .gps-map-area{height:265px;background:#071c22;position:relative;overflow:hidden}
+    .gps-map-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(35,152,183,0.07) 1px,transparent 1px),linear-gradient(90deg,rgba(35,152,183,0.07) 1px,transparent 1px);background-size:28px 28px}
+    .gps-road-h{position:absolute;background:rgba(35,152,183,0.2);border-radius:2px;left:0;right:0;height:4px}
+    .gps-road-v{position:absolute;background:rgba(35,152,183,0.2);border-radius:2px;top:0;bottom:0;width:3px}
+    .gps-route{position:absolute;height:2px;background:linear-gradient(90deg,var(--gold),var(--mint));opacity:0.65;border-radius:1px}
+    .gps-vehicle{position:absolute;width:14px;height:14px;background:var(--gold);border-radius:50%;border:2px solid var(--dark);box-shadow:0 0 0 5px rgba(227,168,54,0.28);animation:vPulse 2s infinite}
+    .gps-label{position:absolute;font-family:var(--ss3);font-size:0.52rem;font-weight:600;letter-spacing:1px;color:rgba(35,152,183,0.75)}
+    .gps-stats-row{padding:1rem 1.2rem;display:flex;gap:0.7rem;flex-wrap:wrap}
+    .gps-stat-box{flex:1;min-width:68px;background:rgba(255,255,255,0.04);border:1px solid rgba(122,218,165,0.12);border-radius:9px;padding:0.62rem 0.85rem}
+    .gps-stat-val{font-family:var(--ss3);font-size:0.95rem;font-weight:700;color:var(--cream)}
+    .gps-stat-key{font-family:var(--ss3);font-size:0.58rem;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:rgba(236,235,187,0.38);margin-top:2px}
+    #why{background:var(--body-bg);padding:100px 0}
+    .why-card{display:flex;gap:1.2rem;background:var(--card-bg);border:1.5px solid var(--border);border-radius:16px;padding:2rem;height:100%;position:relative;overflow:hidden;transition:transform 0.3s,border-color 0.3s,box-shadow 0.3s}
+    .why-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--teal),var(--mint));transform:scaleX(0);transform-origin:left;transition:transform 0.35s}
+    .why-card:hover{border-color:var(--teal);transform:translateY(-7px);box-shadow:0 22px 55px rgba(35,152,183,0.13)}
+    .why-card:hover::after{transform:scaleX(1)}
+    .why-icon{width:50px;height:50px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--mint));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.2rem}
+    .why-title{font-family:var(--ss3);font-size:1.05rem;font-weight:700;color:var(--dark);margin-bottom:0.32rem}
+    .why-desc{font-family:var(--ss3);font-size:0.86rem;font-weight:400;color:var(--muted);line-height:1.65}
+    #testimonials{background:var(--cream);padding:100px 0}
+    .testi-card{background:var(--card-bg);border:1.5px solid #d8e8d4;border-radius:18px;padding:2.1rem;height:100%;position:relative;overflow:hidden}
+    .testi-card::before{content:'"';position:absolute;right:1.4rem;top:0.6rem;font-family:var(--ss3);font-size:6.5rem;font-weight:900;color:var(--teal);opacity:0.07;line-height:1}
+    .testi-stars{color:var(--gold);font-size:0.9rem;margin-bottom:1rem;letter-spacing:2px}
+    .testi-text{font-family:var(--ss3);font-size:0.92rem;font-weight:400;color:var(--muted);line-height:1.82;margin-bottom:1.6rem}
+    .testi-author{display:flex;align-items:center;gap:0.85rem}
+    .testi-avatar{width:46px;height:46px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:var(--ss3);font-size:1.2rem;font-weight:900;color:#fff}
+    .testi-name{font-family:var(--ss3);font-size:0.82rem;font-weight:700;color:var(--dark)}
+    .testi-role{font-family:var(--ss3);font-size:0.65rem;font-weight:400;color:var(--muted)}
+    #cta{background:linear-gradient(140deg,var(--teal-dk) 0%,var(--dark) 65%);padding:100px 0;position:relative;overflow:hidden}
+    #cta::before{content:'RIGHTWAY';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:var(--ss3);font-size:clamp(5rem,18vw,13rem);font-weight:900;color:rgba(122,218,165,0.04);white-space:nowrap;letter-spacing:10px;pointer-events:none}
+    .cta-ring-1{position:absolute;width:420px;height:420px;border-radius:50%;border:1px solid rgba(122,218,165,0.1);top:-120px;right:-100px;pointer-events:none}
+    .cta-ring-2{position:absolute;width:260px;height:260px;border-radius:50%;border:1px solid rgba(227,168,54,0.1);bottom:-60px;left:5%;pointer-events:none}
+    .cta-title{font-family:var(--ss3);font-size:clamp(2.6rem,5.8vw,4.8rem);font-weight:900;color:#fff;line-height:1.0}
+    .cta-sub{font-family:var(--ss3);font-size:1.02rem;font-weight:300;color:rgba(236,235,187,0.6);max-width:430px;line-height:1.82}
+    /* #contact{background:var(--body-bg);padding:100px 0}
+    .contact-form-box{background:var(--card-bg);border:1.5px solid var(--border);border-radius:20px;padding:2.8rem} */
+    .form-lbl{display:block;font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:0.42rem}
+    .form-field{width:100%;background:var(--body-bg);border:1.5px solid var(--border);color:var(--text);border-radius:8px;font-family:var(--ss3);font-size:0.93rem;font-weight:400;padding:0.74rem 1rem;transition:border-color 0.22s,box-shadow 0.22s;outline:none}
+    .form-field::placeholder{color:#a0bdb6}
+    .form-field:focus{border-color:var(--teal);box-shadow:0 0 0 3px rgba(35,152,183,0.1)}
+    .btn-submit{width:100%;background:linear-gradient(135deg,var(--teal),var(--teal-dk));color:#fff;border:none;border-radius:8px;font-family:var(--ss3);font-size:0.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:0.95rem 2rem;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s;box-shadow:0 8px 26px rgba(35,152,183,0.26)}
+    .btn-submit:hover{transform:translateY(-2px);box-shadow:0 14px 38px rgba(35,152,183,0.36)}
+    .ci-row{display:flex;gap:1.1rem;align-items:flex-start;padding:1.2rem 0;border-bottom:1px solid rgba(35,152,183,0.1)}
+    .ci-row:last-child{border-bottom:none}
+    .ci-icon{width:46px;height:46px;flex-shrink:0;border-radius:10px;background:linear-gradient(135deg,var(--teal),var(--mint));display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.05rem}
+    .ci-label{font-family:var(--ss3);font-size:0.6rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+    .ci-value{font-family:var(--ss3);font-size:0.92rem;font-weight:600;color:var(--dark);line-height:1.55}
+    .ci-value a{color:var(--teal)}
+    .ci-value a:hover{color:var(--teal-dk)}
+    .map-box{border-radius:14px;overflow:hidden;border:2px solid var(--border);height:220px;margin-top:0.8rem}
+    .map-box iframe{width:100%;height:100%;border:0}
+footer{background:transparent;border-top:3px solid var(--teal);padding:3.8rem 0 1.8rem}
+    .footer-brand{font-family:var(--ss3);font-size:2.2rem;font-weight:900;color:var(--cream);line-height:1}
+    .footer-brand span{color:var(--mint)}
+    .footer-tagline{font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:rgba(236,235,187,0.42);margin-top:0.2rem}
+    .footer-about{font-family:var(--ss3);font-size:0.87rem;font-weight:300;color:rgba(236,235,187,0.38);line-height:1.75;max-width:300px}
+    .footer-col-title{font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--mint);margin-bottom:1.1rem}
+    .footer-link{font-family:var(--ss3);font-size:0.9rem;font-weight:400;color:rgba(236,235,187,0.48);display:block;margin-bottom:0.58rem;transition:color 0.2s}
+    .footer-link:hover{color:var(--mint)}
+    .soc-btn{width:38px;height:38px;border-radius:8px;background:rgba(255,255,255,0.05);border:1px solid rgba(122,218,165,0.15);display:inline-flex;align-items:center;justify-content:center;color:rgba(236,235,187,0.48);font-size:0.95rem;margin-right:6px;transition:all 0.2s}
+    .soc-btn:hover{background:var(--teal);border-color:var(--teal);color:#fff}
+    .footer-divider{border-top:1px solid rgba(255,255,255,0.08);margin-top:3rem;padding-top:1.6rem}
+    .footer-copy{font-family:var(--ss3);font-size:0.65rem;font-weight:400;letter-spacing:0.8px;color:rgba(236,235,187,0.32)}
+    .footer-copy a{color:rgba(236,235,187,0.32)}
+    .footer-copy a:hover{color:var(--mint)}
+
+    /* ═══════════════════ CAR GPS TRACKER PRODUCT SECTION ═══════════════════ */
+    #car-tracker{background:var(--dark);padding:100px 0;position:relative;overflow:hidden}
+    #car-tracker::before{content:'GPS';position:absolute;right:-2%;top:50%;transform:translateY(-50%);font-family:var(--ss3);font-size:clamp(8rem,22vw,18rem);font-weight:900;color:rgba(122,218,165,0.03);pointer-events:none;letter-spacing:10px}
+    .tracker-hero-badge{display:inline-flex;align-items:center;gap:8px;font-family:var(--ss3);font-size:0.68rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--gold);border:1px solid rgba(227,168,54,0.3);border-radius:50px;padding:0.28rem 1rem;margin-bottom:1.2rem}
+    .tracker-title{font-family:var(--ss3);font-size:clamp(2.4rem,5vw,4rem);font-weight:900;color:#fff;line-height:1.0;margin-bottom:1rem}
+    .tracker-title .hl{color:var(--mint)}
+    .tracker-subtitle{font-family:var(--ss3);font-size:1rem;font-weight:300;color:rgba(236,235,187,0.6);line-height:1.82;max-width:480px;margin-bottom:2rem}
+    .tracker-feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:2rem}
+    .tracker-feat{background:rgba(255,255,255,0.04);border:1px solid rgba(122,218,165,0.12);border-radius:12px;padding:1.1rem 1.2rem;display:flex;align-items:flex-start;gap:0.85rem;transition:border-color 0.25s,background 0.25s}
+    .tracker-feat:hover{border-color:rgba(122,218,165,0.32);background:rgba(122,218,165,0.06)}
+    .tracker-feat-icon{width:36px;height:36px;flex-shrink:0;border-radius:8px;background:linear-gradient(135deg,rgba(35,152,183,0.25),rgba(122,218,165,0.2));display:flex;align-items:center;justify-content:center;color:var(--mint);font-size:0.95rem}
+    .tracker-feat-name{font-family:var(--ss3);font-size:0.82rem;font-weight:700;color:#fff;margin-bottom:0.15rem}
+    .tracker-feat-desc{font-family:var(--ss3);font-size:0.72rem;font-weight:300;color:rgba(236,235,187,0.45);line-height:1.5}
+
+    /* Product card visual */
+    .tracker-product-card{background:linear-gradient(145deg,rgba(255,255,255,0.07),rgba(255,255,255,0.03));border:1.5px solid rgba(122,218,165,0.18);border-radius:24px;padding:2.5rem;position:relative;overflow:hidden}
+    .tracker-product-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--mint),var(--teal))}
+    .tracker-device-visual{width:100%;max-width:280px;margin:0 auto 2rem;aspect-ratio:1;background:radial-gradient(circle at 40% 40%,rgba(35,152,183,0.22),rgba(14,42,51,0.8));border-radius:20px;display:flex;align-items:center;justify-content:center;position:relative;border:1px solid rgba(122,218,165,0.12)}
+    .tracker-device-icon{font-size:5rem;color:var(--mint);opacity:0.85}
+    .tracker-device-pulse{position:absolute;width:100%;height:100%;border-radius:20px;border:1px solid var(--mint);opacity:0;animation:trackerPulse 2.8s ease-out infinite}
+    .tracker-device-pulse2{animation-delay:1.4s}
+    @keyframes trackerPulse{0%{transform:scale(0.88);opacity:0.5}100%{transform:scale(1.12);opacity:0}}
+    .tracker-price-tag{text-align:center;margin-bottom:1.5rem}
+    .tracker-price-mrp{font-family:var(--ss3);font-size:0.8rem;font-weight:400;color:rgba(255, 255, 255, 0.3);text-decoration:line-through;margin-bottom:0.2rem}
+    .tracker-price-main{font-family:var(--ss3);font-size:2.6rem;font-weight:900;color:#fff;line-height:1}
+    .tracker-price-off{display:inline-block;background:rgba(122,218,165,0.18);border:1px solid rgba(122,218,165,0.35);color:var(--mint);font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:1.5px;padding:0.2rem 0.65rem;border-radius:50px;margin-left:0.6rem;vertical-align:middle}
+    .tracker-price-sub{font-family:var(--ss3);font-size:0.7rem;font-weight:400;color:rgba(151, 130, 130, 0.35);margin-top:0.3rem}
+    .tracker-cta-btn{display:block;width:100%;background:linear-gradient(135deg,var(--mint),var(--teal));color:var(--dark);font-family:var(--ss3);font-size:0.78rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:none;border-radius:10px;padding:1rem 2rem;cursor:pointer;transition:all 0.22s;box-shadow:0 8px 32px rgba(122,218,165,0.2);text-align:center;margin-bottom:0.85rem}
+    .tracker-cta-btn:hover{transform:translateY(-2px);box-shadow:0 16px 42px rgba(122,218,165,0.32);color:var(--dark)}
+    .tracker-cta-ghost{display:block;width:100%;background:transparent;border:1.5px solid rgba(236,235,187,0.2);color:rgba(236,235,187,0.65);font-family:var(--ss3);font-size:0.75rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;border-radius:10px;padding:0.9rem 2rem;cursor:pointer;transition:all 0.22s;text-align:center}
+    .tracker-cta-ghost:hover{border-color:var(--gold);color:var(--gold)}
+    .tracker-trust-strip{display:flex;gap:1.5rem;justify-content:center;margin-top:1.5rem;flex-wrap:wrap}
+    .tracker-trust-item{display:flex;align-items:center;gap:0.45rem;font-family:var(--ss3);font-size:0.62rem;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:rgba(236,235,187,0.38)}
+    .tracker-trust-item i{color:var(--mint);font-size:0.8rem}
+
+    /* HERO SECTION */
+.hero-new{
+   
+    background:var(--dark);
+     padding:120px 0 140px;
+}
+
+.hero-badge{
+    display:inline-block;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(122,218,165,0.25);
+    color:var(--mint);
+    padding:10px 20px;
+    border-radius:40px;
+    font-weight:600;
+    margin-bottom:25px;
+}
+
+.hero-heading{
+    font-size:4.5rem;
+    font-weight:800;
+    line-height:1.1;
+    color:#ffffff;
+}
+
+.hero-heading span{
+    display:block;
+    color:var(--mint);
+}
+
+.hero-text{
+    margin-top:25px;
+    font-size:1.1rem;
+    color:rgba(236,235,187,0.72);
+    line-height:1.8;
+}
+
+.hero-buttons{
+    margin-top:35px;
+    display:flex;
+    gap:15px;
+}
+
+.btn-orange{
+    background:linear-gradient(135deg,var(--mint),var(--teal));
+    color:#0B0F14;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:10px;
+    font-weight:700;
+}
+
+
+.hero-pay{
+    display:block;
+    color:#fff;
+}
+
+.hero-gold{
+    color:var(--gold);
+    display:inline;
+}
+
+.vehicle-card{
+    position:relative;
+    text-align:center;
+}
+
+.hero-floating-card{
+    position:absolute;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(122,218,165,0.18);
+    border-radius:14px;
+    padding:14px 18px;
+    min-width:180px;
+    color:#fff;
+}
+
+.hero-floating-card small{
+    display:block;
+    color:var(--mint);
+    text-transform:uppercase;
+    letter-spacing:1px;
+    margin-bottom:6px;
+    font-size:0.7rem;
+}
+
+.hero-floating-card h5{
+    font-weight:800;
+    margin-bottom:4px;
+}
+
+.hero-floating-card p{
+    margin:0;
+    font-size:0.8rem;
+    color:rgba(255,255,255,0.7);
+}
+
+
+.hero-heading{
+    font-size:4.5rem;
+    font-weight:800;
+    line-height:1.1;
+    color:#fff;
+}
+
+.hero-heading span{
+    display:inline;
+}
+
+.hero-heading > .hero-pay{
+    color:#fff;
+}
+
+.hero-gold{
+    color:var(--gold);
+}
+
+.card-one{
+    top:10%;
+    left:-20px;
+}
+
+.card-two{
+    top:40%;
+    right:-20px;
+}
+
+.card-three{
+    bottom:0;
+    left:20%;
+    min-width:240px;
+}
+
+.live-status{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    color:var(--mint);
+    font-size:0.7rem;
+    margin-bottom:6px;
+}
+
+.live-dot{
+    width:8px;
+    height:8px;
+    background:var(--mint);
+    border-radius:50%;
+    animation:blink 1.2s infinite;
+}
+
+.deducted-text{
+    font-size:0.7rem;
+    font-weight:400;
+    color:rgba(255,255,255,0.55);
+}
+
+
+/* Right Side Cards */
+.hero-cards{
+    padding-left:30px;
+}
+
+.hero-card{
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(122,218,165,0.18);
+    backdrop-filter:blur(14px);
+    border-radius:18px;
+    padding:24px;
+    height:100%;
+    transition:0.3s;
+}
+
+.hero-card:hover{
+    transform:translateY(-4px);
+    border-color:rgba(122,218,165,0.35);
+}
+
+.card-label{
+    color:var(--mint);
+    font-size:0.72rem;
+    font-weight:700;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:8px;
+}
+
+.card-value{
+    color:#fff;
+    font-size:1.9rem;
+    font-weight:800;
+    line-height:1.1;
+}
+
+.card-sub{
+    color:rgba(255,255,255,0.55);
+    font-size:0.8rem;
+    margin-top:6px;
+}
+
+.card-progress{
+    margin-top:14px;
+    height:4px;
+    background:rgba(255,255,255,0.08);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.card-progress-fill{
+    width:88%;
+    height:100%;
+    background:linear-gradient(90deg,var(--mint),var(--gold));
+    border-radius:20px;
+}
+
+.live-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    padding:4px 10px;
+    margin-bottom:10px;
+    background:rgba(122,218,165,0.12);
+    border:1px solid rgba(122,218,165,0.25);
+    border-radius:30px;
+    color:var(--mint);
+    font-size:0.65rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.live-dot{
+    width:6px;
+    height:6px;
+    background:var(--mint);
+    border-radius:50%;
+    animation:blink 1.2s infinite;
+}
+
+.speed-value{
+    color:var(--mint);
+    font-size:1.5rem;
+}
+
+.hero-card-wide{
+    display:flex;
+    align-items:center;
+    gap:18px;
+}
+
+.location-icon{
+    font-size:2.6rem;
+    color:var(--gold);
+    opacity:0.85;
+    line-height:1;
+}
+
+.deducted-label{
+    font-size:0.75rem;
+    font-weight:400;
+    color:rgba(255,255,255,0.45);
+    margin-left:6px;
+}
+
+@media (max-width:991px){
+    .hero-cards{
+        margin-top:40px;
+        padding-left:0;
+    }
+}
+
+.btn-dark-custom{
+    background:rgba(0,0,0,0.28);
+    color:#fff;
+    text-decoration:none;
+    padding:14px 30px;
+    border-radius:10px;
+    border:1px solid rgba(255,255,255,0.10);
+    font-weight:700;
+}
+
+.hero-stats{
+    display:flex;
+    gap:20px;
+    margin-top:50px;
+}
+
+.stat-box{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    min-width:140px;
+}
+
+.stat-box h3{
+    color:#f97316;
+    margin:0;
+    font-weight:700;
+}
+
+.stat-box p{
+    margin:0;
+    color:#6b7280;
+}
+
+.vehicle-card{
+    text-align:center;
+}
+
+.vehicle-card img{
+    max-width:100%;
+}
+.services-new{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.section-badge{
+    background:#fff7ed;
+    color:#f97316;
+    padding:10px 20px;
+    border-radius:30px;
+    font-weight:600;
+}
+
+.section-heading{
+    font-size:3rem;
+    font-weight:800;
+    color:#111827;
+    margin-top:20px;
+}
+
+.section-subtitle{
+    color:#6b7280;
+    max-width:700px;
+    margin:auto;
+}
+/* =========================
+   SERVICES PREMIUM
+========================= */
+
+.services-premium{
+    padding:120px 0;
+    background:var(--body-bg);
+    position:relative;
+    overflow:hidden;
+}
+
+.services-premium::before{
+    content:'';
+    position:absolute;
+    top:-180px;
+    right:-150px;
+    width:450px;
+    height:450px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(0,85,218,.06),
+        transparent 72%
+    );
+    pointer-events:none;
+}
+
+.services-header{
+    margin-bottom:70px;
+}
+
+.section-badge{
+    display:inline-block;
+    padding:10px 22px;
+
+    background:rgba(0,85,218,.08);
+    color:var(--teal);
+
+    border:1px solid rgba(0,85,218,.18);
+    border-radius:50px;
+
+    font-size:.82rem;
+    font-weight:700;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+}
+
+.services-title{
+    font-family:var(--ss3); 
+   font-size:clamp(2rem,4vw,4rem);
+   font-weight:900;
+    color:var(--dark);
+    margin-top:25px;
+    line-height:1;
+}
+
+.services-title span{
+    color:var(--teal);
+}
+
+.services-header p{
+    color:var(--muted);
+    max-width:700px;
+    margin:20px auto 0;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.service-premium-card{
+    height:100%;
+    padding:35px;
+    border-radius:24px;
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,.98) 0%,
+        rgba(250,252,255,.97) 45%,
+        rgba(241,247,255,.95) 100%
+    );
+
+    border:1px solid rgba(0,85,218,.12);
+
+    backdrop-filter:blur(18px);
+
+    transition:all .35s ease;
+
+    overflow:hidden;
+    position:relative;
+
+    box-shadow:
+        0 12px 35px rgba(0,85,218,.06),
+        inset 0 1px 0 rgba(255,255,255,.85);
+}
+
+.service-premium-card::before{
+    content:'';
+
+    position:absolute;
+
+    width:240px;
+    height:240px;
+
+    top:-120px;
+    right:-120px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(42,123,239,.12),
+        rgba(0,85,218,.05),
+        transparent 72%
+    );
+
+    transition:.4s ease;
+}
+
+.service-premium-card::after{
+    content:'';
+    position:absolute;
+    left:0;
+    top:0;
+    right:0;
+    height:4px;
+
+    background:
+    linear-gradient(
+        90deg,
+        #0055DA,
+        #2A7BEF,
+        #73AEFF
+    );
+}
+
+.service-premium-card:hover{
+    transform:translateY(-10px);
+
+    border-color:rgba(0,85,218,.25);
+
+    background:
+    linear-gradient(
+        145deg,
+        rgba(255,255,255,1) 0%,
+        rgba(248,251,255,.98) 45%,
+        rgba(236,245,255,.96) 100%
+    );
+
+    box-shadow:
+        0 22px 50px rgba(0,85,218,.12),
+        0 8px 20px rgba(0,85,218,.06);
+}
+
+.service-premium-card:hover::before{
+    transform:scale(1.15);
+}
+
+/* =========================
+   TOP AREA
+========================= */
+
+.service-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:28px;
+}
+
+.service-no{
+    font-size:3rem;
+    font-weight:900;
+    color:rgba(0,85,218,.10);
+    line-height:1;
+}
+
+.service-icon{
+    width:70px;
+    height:70px;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #0055DA 0%,
+        #2A7BEF 100%
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+    font-size:1.7rem;
+
+    box-shadow:
+        0 12px 28px rgba(0,85,218,.22);
+
+    transition:.35s ease;
+}
+
+.service-premium-card:hover .service-icon{
+    transform:rotate(-5deg) scale(1.05);
+}
+
+/* =========================
+   CONTENT
+========================= */
+
+.service-premium-card h3{
+    color:var(--dark);
+    font-size:1.55rem;
+    font-weight:800;
+    margin-bottom:15px;
+}
+
+.service-premium-card p{
+    color:var(--muted);
+    line-height:1.85;
+    font-size:.95rem;
+}
+
+/* =========================
+   TAGS
+========================= */
+
+.service-tags{
+    margin-top:24px;
+}
+
+.service-tags span{
+    display:inline-block;
+
+    padding:8px 16px;
+
+    margin-right:8px;
+    margin-bottom:8px;
+
+    border-radius:30px;
+
+    background:
+    linear-gradient(
+        135deg,
+        rgba(0,85,218,.06),
+        rgba(42,123,239,.03)
+    );
+
+    border:1px solid rgba(0,85,218,.12);
+
+    color:var(--teal-dk);
+
+    font-size:.8rem;
+    font-weight:700;
+
+    transition:all .25s ease;
+}
+
+.service-tags span:hover{
+    background:
+    linear-gradient(
+        135deg,
+        #0055DA,
+        #2A7BEF
+    );
+
+    border-color:transparent;
+    color:#fff;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width:768px){
+
+    .services-premium{
+        padding:90px 0;
+    }
+
+    .services-title{
+        font-size:2.5rem;
+    }
+
+    .service-premium-card{
+        padding:26px;
+    }
+
+    .service-icon{
+        width:60px;
+        height:60px;
+        font-size:1.45rem;
+    }
+
+    .service-no{
+        font-size:2.5rem;
+    }
+}
+/* =========================
+   FASTAG PREMIUM - BLUE THEME
+   (Same premium gradient style as old red theme)
+========================= */
+
+#fastag-premium{
+    padding:110px 0;
+    background:var(--body-bg);
+    position:relative;
+    overflow:hidden;
+}
+
+#fastag-premium::before{
+    content:'';
+    position:absolute;
+    width:520px;
+    height:520px;
+    top:-220px;
+    left:-180px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(0,85,218,.06),
+        transparent 72%
+    );
+    pointer-events:none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.fastag-header{
+    max-width:800px;
+    margin:0 auto 55px;
+    text-align:center;
+}
+
+.fastag-title{
+    font-size:3.4rem;
+    font-weight:900;
+    color:var(--dark);
+    margin:14px 0;
+    line-height:1;
+}
+
+.fastag-title span{
+    color:var(--teal);
+}
+
+.fastag-desc{
+    color:var(--muted);
+    line-height:1.8;
+    max-width:720px;
+    margin:0 auto;
+    font-size:1rem;
+}
+
+/* =========================
+   FASTAG CARD
+========================= */
+
+.fastag-card-wrapper{
+    max-width:720px;
+    margin:0 auto 55px;
+}
+
+.fastag-card-new{
+    background:linear-gradient(
+        135deg,
+        rgba(7,26,51,.97) 0%,
+        rgba(11,58,145,.95) 45%,
+        rgba(0,85,218,.90) 100%
+    );
+
+    border-radius:30px;
+    padding:28px 32px;
+    color:#fff;
+
+    border:1px solid rgba(115,174,255,.18);
+    backdrop-filter:blur(20px);
+
+    box-shadow:
+        0 20px 60px rgba(0,35,120,.28);
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.4s ease;
+}
+
+.fastag-card-new::before{
+    content:'';
+    position:absolute;
+
+    width:280px;
+    height:280px;
+
+    top:-130px;
+    right:-130px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(115,174,255,.18),
+        rgba(42,123,239,.08),
+        transparent 72%
+    );
+}
+
+.fastag-card-new::after{
+    content:'';
+    position:absolute;
+    left:0;
+    top:0;
+    right:0;
+    height:4px;
+
+    background:linear-gradient(
+        90deg,
+        #73AEFF,
+        #2A7BEF,
+        #0055DA
+    );
+}
+
+.fastag-card-new:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 28px 70px rgba(0,60,160,.35);
+}
+
+/* =========================
+   CARD TOP
+========================= */
+
+.card-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:24px;
+}
+
+.chip-box{
+    width:62px;
+    height:44px;
+
+    border-radius:10px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,.22),
+        rgba(255,255,255,.08)
+    );
+
+    border:1px solid rgba(255,255,255,.18);
+}
+
+.badge-active-new{
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+
+    padding:6px 14px;
+
+    background:rgba(255,255,255,.10);
+    border:1px solid rgba(255,255,255,.14);
+    border-radius:50px;
+
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:1px;
+
+    color:#73AEFF;
+}
+
+/* =========================
+   CARD CONTENT
+========================= */
+
+.plate-number{
+    font-size:1.8rem;
+    font-weight:900;
+    letter-spacing:3px;
+    margin-bottom:6px;
+    color:#fff;
+}
+
+.owner-name{
+    margin-bottom:20px;
+    color:rgba(255,255,255,.72);
+}
+
+.detail-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:10px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.10);
+}
+
+.detail-row span{
+    color:rgba(255,255,255,.62);
+}
+
+.detail-row strong{
+    color:#fff;
+    font-weight:700;
+}
+
+.enabled{
+    color:#7DD3FC !important;
+}
+
+/* =========================
+   ANALYTICS
+========================= */
+
+.analytics-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-bottom:40px;
+}
+
+.analytic-card{
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.98),
+        rgba(247,250,255,.96),
+        rgba(238,246,255,.94)
+    );
+
+    border:1px solid rgba(0,85,218,.12);
+    border-radius:22px;
+
+    padding:22px;
+    text-align:center;
+
+    backdrop-filter:blur(18px);
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 12px 32px rgba(0,85,218,.06);
+}
+
+.analytic-card::before{
+    content:'';
+    position:absolute;
+
+    width:180px;
+    height:180px;
+
+    top:-90px;
+    right:-90px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(42,123,239,.10),
+        transparent 72%
+    );
+}
+
+.analytic-card:hover{
+    transform:translateY(-6px);
+
+    border-color:rgba(0,85,218,.24);
+
+    box-shadow:
+        0 20px 45px rgba(0,85,218,.10);
+}
+
+.analytic-label{
+    color:var(--muted);
+    font-size:.9rem;
+    margin-bottom:8px;
+}
+
+.analytic-value{
+    font-size:1.9rem;
+    color:var(--dark);
+    font-weight:900;
+    margin-bottom:8px;
+}
+
+.green{
+    color:#16a34a;
+}
+
+.orange{
+    color:#d97706;
+}
+
+.blue{
+    color:var(--teal);
+}
+
+/* =========================
+   FEATURES
+========================= */
+
+.fastag-features{
+    display:grid;
+    gap:20px;
+    max-width:900px;
+    margin:auto;
+}
+
+.feature-card{
+    background:linear-gradient(
+        145deg,
+        rgba(255,255,255,.98),
+        rgba(247,250,255,.96),
+        rgba(238,246,255,.94)
+    );
+
+    border:1px solid rgba(0,85,218,.12);
+    border-radius:22px;
+
+    padding:24px;
+
+    display:flex;
+    align-items:flex-start;
+    gap:18px;
+
+    backdrop-filter:blur(20px);
+
+    position:relative;
+    overflow:hidden;
+
+    transition:.35s ease;
+
+    box-shadow:
+        0 12px 32px rgba(0,85,218,.06);
+}
+
+.feature-card::before{
+    content:'';
+    position:absolute;
+
+    width:170px;
+    height:170px;
+
+    top:-80px;
+    right:-80px;
+
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(42,123,239,.08),
+        transparent 72%
+    );
+}
+
+.feature-card:hover{
+    transform:translateY(-6px);
+
+    border-color:rgba(0,85,218,.22);
+
+    box-shadow:
+        0 20px 45px rgba(0,85,218,.10);
+}
+
+.feature-icon{
+    width:52px;
+    height:52px;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        #0055DA 0%,
+        #2A7BEF 60%,
+        #73AEFF 100%
+    );
+
+    color:#fff;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    flex-shrink:0;
+
+    font-size:1rem;
+
+    box-shadow:
+        0 10px 28px rgba(0,85,218,.22);
+}
+
+.feature-card h5{
+    color:var(--dark);
+    font-size:1.05rem;
+    font-weight:800;
+    margin-bottom:6px;
+}
+
+.feature-card p{
+    color:var(--muted);
+    margin:0;
+    line-height:1.7;
+    font-size:.92rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:992px){
+
+    .analytics-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    #fastag-premium{
+        padding:90px 0;
+    }
+
+    .fastag-title{
+        font-size:2.5rem;
+    }
+
+    .fastag-card-new{
+        padding:24px;
+    }
+
+    .plate-number{
+        font-size:1.35rem;
+        letter-spacing:2px;
+    }
+
+    .feature-card{
+        padding:20px;
+    }
+}
+
+@media(max-width:576px){
+    .stats-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .stats-modern{
+        margin-top:40px;
+    }
+}
+/* =========================
+   MODERN STATS
+========================= */
+
+.stats-modern{
+    position:relative;
+    margin-top:-80px;
+    z-index:10;
+}
+
+.stats-wrapper{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat-card{
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(0,85,218,0.18);
+
+    border-radius:24px;
+
+    padding:35px 20px;
+    text-align:center;
+
+    transition:.4s ease;
+
+    /* ensure readable text on lighter cards */
+    color:var(--dark);
+
+    box-shadow:
+    0 15px 40px rgba(0,0,0,0.08);
+}
+
+
+.stat-card:hover{
+    transform:translateY(-10px);
+
+    border-color:rgba(0,85,218,0.45);
+
+    box-shadow:
+    0 20px 50px rgba(0,85,218,0.12);
+}
+
+.stat-icon{
+    width:70px;
+    height:70px;
+
+    margin:0 auto 20px;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--teal-lt),
+    var(--mint)
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+    font-size:1.6rem;
+
+    box-shadow:
+    0 10px 25px rgba(0,85,218,.20);
+}
+
+.stat-card h2{
+    color:var(--dark);
+    font-size:2.4rem;
+    font-weight:800;
+    margin-bottom:10px;
+}
+
+.stat-card p{
+    color:var(--muted);
+    margin:0;
+    font-size:.95rem;
+}
+
+/* MOBILE */
+
+@media(max-width:992px){
+    .stats-wrapper{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:576px){
+    .stats-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .stats-modern{
+        margin-top:40px;
+    }
+}
+
+
+/* ==========================================
+   TRACKER PREMIUM SECTION - BLUE THEME
+========================================== */
+
+#tracker-premium{
+    position:relative;
+    overflow:hidden;
+    padding:120px 0 140px;
+    background:var(--dark);
+}
+
+/* Background glow */
+#tracker-premium::before{
+    content:'';
+    position:absolute;
+    top:-180px;
+    right:-180px;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(0,85,218,.10),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+#tracker-premium::after{
+    content:'';
+    position:absolute;
+    bottom:-160px;
+    left:-160px;
+    width:340px;
+    height:340px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(42,123,239,.08),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.tracker-header{
+    max-width:850px;
+    margin:0 auto 70px;
+    text-align:center;
+}
+
+.tracker-title{
+    font-size:4rem;
+    font-weight:900;
+    color:#fff;
+    margin:20px 0;
+    line-height:1.05;
+    letter-spacing:-1px;
+}
+
+.tracker-title span{
+    display:block;
+    color:var(--teal-lt);
+}
+
+.tracker-desc{
+    max-width:720px;
+    margin:0 auto;
+    color:rgba(255,255,255,.68);
+    line-height:1.85;
+    font-size:1.02rem;
+}
+
+/* ==========================================
+   FEATURE CARDS
+========================================== */
+
+#tracker-premium .service-premium-card{
+    min-height:220px;
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.08),
+            rgba(255,255,255,.03)
+        );
+
+    border:1.5px solid rgba(0,85,218,.18);
+
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 18px 45px rgba(0,0,0,.28);
+
+    transition:.35s ease;
+}
+
+#tracker-premium .service-premium-card::before{
+    content:'';
+    position:absolute;
+    width:220px;
+    height:220px;
+    top:-110px;
+    right:-110px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(42,123,239,.15),
+            transparent 70%
+        );
+}
+
+#tracker-premium .service-premium-card:hover{
+    transform:translateY(-8px);
+    border-color:rgba(42,123,239,.45);
+    box-shadow:
+        0 25px 55px rgba(0,85,218,.18);
+}
+
+#tracker-premium .service-icon{
+    width:70px;
+    height:70px;
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        var(--teal-lt),
+        var(--teal)
+    );
+
+    color:#fff;
+    font-size:1.7rem;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    margin-bottom:22px;
+
+    box-shadow:
+        0 12px 28px rgba(0,85,218,.28);
+}
+
+#tracker-premium .service-premium-card h3{
+    color:#fff;
+    font-size:1.4rem;
+    margin-bottom:14px;
+    font-weight:700;
+}
+
+#tracker-premium .service-premium-card p{
+    color:rgba(255,255,255,.65);
+    line-height:1.8;
+    margin:0;
+}
+
+/* ==========================================
+   PRODUCT CARD
+========================================== */
+
+.tracker-product-card{
+    max-width:840px;
+    margin:70px auto;
+    padding:40px;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.08),
+            rgba(255,255,255,.03)
+        );
+
+    border:1.5px solid rgba(0,85,218,.18);
+
+    border-radius:28px;
+
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    position:relative;
+    overflow:hidden;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.30);
+
+    text-align:center;
+}
+
+.tracker-product-card::before{
+    content:'';
+    position:absolute;
+    top:-140px;
+    right:-140px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:
+        radial-gradient(
+            circle,
+            rgba(42,123,239,.16),
+            transparent 72%
+        );
+}
+
+.tracker-product-card::after{
+    content:'';
+    position:absolute;
+    top:0;
+    left:0;
+    right:0;
+    height:3px;
+    background:linear-gradient(
+        90deg,
+        var(--teal-lt),
+        var(--teal),
+        var(--gold)
+    );
+}
+
+/* Device */
+
+.tracker-device{
+    width:92px;
+    height:92px;
+    margin:0 auto 22px;
+
+    border-radius:22px;
+
+    background:linear-gradient(
+        135deg,
+        var(--teal-lt),
+        var(--teal)
+    );
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#fff;
+    font-size:2.5rem;
+
+    box-shadow:
+        0 14px 30px rgba(0,85,218,.28);
+}
+
+.tracker-mrp{
+    color:rgba(255,255,255,.35);
+    text-decoration:line-through;
+    margin-bottom:10px;
+}
+
+.tracker-price{
+    color:#fff;
+    font-size:3rem;
+    font-weight:900;
+    line-height:1;
+    margin-bottom:12px;
+}
+
+.tracker-price span{
+    display:inline-block;
+    margin-left:12px;
+
+    background:rgba(42,123,239,.15);
+    border:1px solid rgba(42,123,239,.35);
+
+    color:var(--teal-lt);
+
+    padding:4px 12px;
+    border-radius:30px;
+
+    font-size:.85rem;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.tracker-plan{
+    color:rgba(255,255,255,.65);
+    max-width:520px;
+    margin:0 auto 30px;
+    line-height:1.8;
+}
+
+.tracker-buttons{
+    display:flex;
+    justify-content:center;
+    gap:16px;
+    flex-wrap:wrap;
+}
+
+/* ==========================================
+   TRUST STRIP
+========================================== */
+
+.tracker-trust{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+    margin-top:30px;
+}
+
+.trust-item{
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,.07),
+            rgba(255,255,255,.03)
+        );
+
+    border:1px solid rgba(0,85,218,.18);
+
+    border-radius:18px;
+
+    padding:22px 18px;
+    text-align:center;
+
+    backdrop-filter:blur(16px);
+
+    transition:.3s ease;
+}
+
+.trust-item:hover{
+    transform:translateY(-6px);
+    border-color:rgba(42,123,239,.40);
+    box-shadow:0 18px 35px rgba(0,85,218,.12);
+}
+
+.trust-item strong{
+    display:block;
+    color:var(--teal-lt);
+    font-size:1.5rem;
+    font-weight:800;
+    margin-bottom:6px;
+}
+
+.trust-item span{
+    color:rgba(255,255,255,.60);
+    font-size:.9rem;
+}
+
+.trust-item i{
+    color:var(--teal-lt);
+    margin-right:8px;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width:991px){
+
+    #tracker-premium{
+        padding:90px 0 100px;
+    }
+
+    .tracker-title{
+        font-size:3rem;
+    }
+
+    .tracker-trust{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media (max-width:767px){
+
+    #tracker-premium{
+        padding:80px 0;
+    }
+
+    .tracker-title{
+        font-size:2.4rem;
+    }
+
+    .tracker-product-card{
+        padding:28px 22px;
+    }
+
+    .tracker-price{
+        font-size:2.4rem;
+    }
+
+    .tracker-buttons{
+        flex-direction:column;
+    }
+
+    .tracker-buttons a{
+        width:100%;
+    }
+
+    .tracker-trust{
+        grid-template-columns:1fr;
+    }
+}
+
+
+
+
+/* ==========================
+   GPS TRACKER SECTION
+========================== */
+
+.gps-section{
+    padding:120px 0;
+    background:#081223;
+}
+
+.gps-header{
+    margin-bottom:80px;
+}
+
+.gps-title{
+    font-size:4rem;
+    font-weight:800;
+    color:white;
+    margin-top:25px;
+}
+
+.gps-title span{
+    color:#f97316;
+}
+
+.gps-header p{
+    color:#94a3b8;
+}
+
+.gps-dashboard{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:30px;
+
+    padding:30px;
+
+    backdrop-filter:blur(20px);
+}
+
+.gps-map{
+
+    height:320px;
+
+    border-radius:20px;
+
+    background:
+    linear-gradient(
+    135deg,
+    #111827,
+    #1f2937
+    );
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+.gps-map i{
+
+    color:#f97316;
+
+    font-size:4rem;
+}
+
+.gps-ping{
+
+    position:absolute;
+
+    width:120px;
+
+    height:120px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(249,115,22,.5);
+
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+
+0%{
+transform:scale(.8);
+opacity:1;
+}
+
+100%{
+transform:scale(2);
+opacity:0;
+}
+
+}
+
+.gps-car{
+
+    position:absolute;
+
+    bottom:40px;
+
+    right:40px;
+
+    color:white;
+
+    font-size:2rem;
+}
+
+.gps-status{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.status-box{
+
+    background:rgba(255,255,255,.04);
+
+    border-radius:15px;
+
+    padding:20px;
+
+    text-align:center;
+}
+
+.status-box span{
+    color:#94a3b8;
+}
+
+.status-box h5{
+    color:white;
+    margin-top:10px;
+}
+
+.gps-features{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+    margin-bottom:40px;
+}
+
+.gps-feature{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    padding:18px;
+
+    color:white;
+}
+
+.gps-feature i{
+    color:#f97316;
+    margin-right:10px;
+}
+
+.gps-price-card{
+
+    padding:35px;
+
+    border-radius:25px;
+
+    background:linear-gradient(
+    135deg,
+    #f97316,
+    #fb923c
+    );
+
+    color:white;
+}
+
+.old-price{
+
+    text-decoration:line-through;
+
+    opacity:.7;
+}
+
+.new-price{
+
+    font-size:3rem;
+
+    font-weight:800;
+}
+
+.discount{
+
+    margin-bottom:20px;
+}
+
+.gps-btn{
+
+    display:inline-block;
+
+    padding:14px 30px;
+
+    background:white;
+
+    color:#f97316;
+
+    border-radius:12px;
+
+    text-decoration:none;
+
+    font-weight:700;
+}
+
+
+
+/* ======================================
+   GPS TRACKER PREMIUM SECTION
+====================================== */
+
+#gps-tracker-premium{
+    padding:120px 0;
+    background:#050b18;
+    position:relative;
+    overflow:hidden;
+}
+
+#gps-tracker-premium::before{
+    content:'';
+    position:absolute;
+    width:500px;
+    height:500px;
+    background:rgba(249,115,22,.08);
+    border-radius:50%;
+    top:-200px;
+    right:-150px;
+    filter:blur(120px);
+}
+
+/* HEADER */
+
+.gps-head{
+    max-width:900px;
+    margin:0 auto 80px;
+}
+
+.gps-main-title{
+    font-size:4rem;
+    font-weight:800;
+    color:#fff;
+    line-height:1.1;
+    margin:25px 0;
+}
+
+.gps-main-title span{
+    color:#f97316;
+}
+
+.gps-description{
+    max-width:700px;
+    margin:auto;
+    color:#94a3b8;
+    font-size:1rem;
+    line-height:1.8;
+}
+
+/* DEVICE CARD */
+
+.gps-device-card{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    height:320px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        135deg,
+        #111827,
+        #1f2937
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+.gps-device-icon{
+
+    font-size:7rem;
+
+    color:#f97316;
+
+    z-index:2;
+}
+
+.device-name{
+
+    margin-top:25px;
+
+    color:white;
+
+    font-size:1.1rem;
+
+    font-weight:600;
+
+    letter-spacing:2px;
+
+    z-index:2;
+}
+
+/* PULSE RINGS */
+
+.gps-ring{
+
+    position:absolute;
+
+    border-radius:50%;
+
+    border:2px solid rgba(249,115,22,.3);
+
+    animation:gpsPulse 3s infinite;
+}
+
+.ring-1{
+
+    width:180px;
+
+    height:180px;
+}
+
+.ring-2{
+
+    width:260px;
+
+    height:260px;
+
+    animation-delay:1s;
+}
+
+@keyframes gpsPulse{
+
+    0%{
+        transform:scale(.8);
+        opacity:1;
+    }
+
+    100%{
+        transform:scale(1.4);
+        opacity:0;
+    }
+}
+
+/* FEATURES GRID */
+
+.gps-features-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:60px;
+}
+
+.gps-feature-box{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    padding:25px;
+
+    text-align:center;
+
+    transition:.35s ease;
+
+    backdrop-filter:blur(12px);
+}
+
+.gps-feature-box:hover{
+
+    transform:translateY(-8px);
+
+    border-color:rgba(249,115,22,.4);
+
+    box-shadow:0 15px 40px rgba(249,115,22,.12);
+}
+
+.gps-feature-box i{
+
+    font-size:2rem;
+
+    color:#f97316;
+
+    margin-bottom:15px;
+
+    display:block;
+}
+
+.gps-feature-box h5{
+
+    color:white;
+
+    font-size:1rem;
+
+    margin-bottom:10px;
+}
+
+.gps-feature-box p{
+
+    color:#94a3b8;
+
+    font-size:.85rem;
+
+    line-height:1.6;
+
+    margin:0;
+}
+
+/* PRICE CARD */
+
+.gps-price-panel{
+
+    max-width:850px;
+
+    margin:0 auto 40px;
+
+    text-align:center;
+
+    padding:45px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        135deg,
+        #f97316,
+        #fb923c
+    );
+
+    color:white;
+
+    box-shadow:0 20px 60px rgba(249,115,22,.25);
+}
+
+.tracker-price-mrp{
+
+    text-decoration:line-through;
+
+    opacity:.8;
+
+    margin-bottom:10px;
+}
+
+.tracker-price-main{
+
+    font-size:4rem;
+
+    font-weight:800;
+
+    line-height:1;
+}
+
+.tracker-price-off{
+
+    font-size:1rem;
+
+    font-weight:700;
+
+    margin-top:10px;
+}
+
+.tracker-price-sub{
+
+    margin-top:15px;
+
+    opacity:.95;
+}
+
+/* BUTTONS */
+
+.gps-btn-main{
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    background:white;
+
+    color:#f97316;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    font-weight:700;
+
+    margin-right:10px;
+}
+
+.gps-btn-main:hover{
+    color:#f97316;
+}
+
+.gps-btn-outline{
+
+    display:inline-block;
+
+    padding:14px 32px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:12px;
+}
+
+.gps-btn-outline:hover{
+    color:white;
+}
+
+/* TRUST SECTION */
+
+.gps-trust{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-bottom:50px;
+}
+
+.trust-item{
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    padding:20px;
+
+    border-radius:16px;
+
+    text-align:center;
+
+    color:white;
+}
+
+.trust-item i{
+
+    display:block;
+
+    color:#f97316;
+
+    font-size:1.5rem;
+
+    margin-bottom:10px;
+}
+
+/* CONVERTED VEHICLES */
+
+.converted-modern{
+
+    max-width:700px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.04);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:25px;
+}
+
+.converted-number{
+
+    font-size:3rem;
+
+    font-weight:800;
+
+    color:#f97316;
+
+    margin-bottom:10px;
+}
+
+.converted-label{
+
+    color:#cbd5e1;
+
+    font-size:1rem;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .gps-features-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gps-trust{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .gps-main-title{
+        font-size:3rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .gps-main-title{
+        font-size:2.2rem;
+    }
+
+    .gps-features-grid{
+        grid-template-columns:1fr;
+    }
+
+    .gps-trust{
+        grid-template-columns:1fr;
+    }
+
+    .tracker-price-main{
+        font-size:3rem;
+    }
+
+    .gps-btn-main,
+    .gps-btn-outline{
+        display:block;
+        margin:10px 0;
+    }
+}
+
+
+/* ==========================================
+   TRACKER FEATURES
+========================================== */
+
+#tracker-features{
+    padding:100px 0;
+    background:#08111f;
+}
+
+.section-head{
+    max-width:750px;
+    margin:auto;
+    margin-bottom:70px;
+}
+
+.section-sub{
+    color:rgba(255,255,255,.65);
+    max-width:600px;
+    margin:auto;
+}
+
+.app-mockup{
+    background:rgba(255,255,255,.04);
+    border:1px solid rgba(122,218,165,0.14);
+    border-radius:28px;
+    padding:24px;
+    backdrop-filter:blur(12px);
+}
+
+.app-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+    color:#fff;
+    font-weight:600;
+}
+
+.live-status{
+    display:flex;
+    align-items:center;
+    gap:8px;
+    color:#58ff9b;
+    font-size:.8rem;
+}
+
+.live-dot{
+    width:8px;
+    height:8px;
+    border-radius:50%;
+    background:#58ff9b;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:12px;
+    margin-bottom:25px;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.04);
+    border-radius:18px;
+    padding:16px;
+}
+
+.stat-box h3{
+    color:#fff;
+    margin-bottom:4px;
+}
+
+.stat-box span{
+    color:rgba(255,255,255,.6);
+    font-size:.85rem;
+}
+
+.alerts-title{
+    color:#f6c56f;
+    margin-bottom:15px;
+    font-size:.8rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.alert-card{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    background:rgba(255,255,255,.03);
+    border-radius:14px;
+    padding:14px;
+    margin-bottom:12px;
+}
+
+.alert-card i{
+    color:#f6c56f;
+    font-size:1.1rem;
+}
+
+.alert-card h6{
+    color:#fff;
+    margin-bottom:2px;
+}
+
+.alert-card span{
+    color:rgba(255,255,255,.55);
+    font-size:.85rem;
+}
+
+/* RIGHT SIDE */
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+}
+
+.feature-card-mini{
+    background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.025));
+    border:1.5px solid rgba(0,85,218,0.20);
+    border-radius:22px;
+    padding:28px;
+    transition:.35s;
+    position:relative;
+    overflow:hidden;
+}
+
+.feature-card-mini::after{
+    content:'';
+    position:absolute;
+    left:0;
+    right:0;
+    top:0;
+    height:4px;
+    background:linear-gradient(90deg, #0055DA, #2A7BEF, #73AEFF);
+    opacity:0.9;
+}
+
+.feature-card-mini:hover{
+    transform:translateY(-6px);
+    border-color:rgba(42,123,239,0.45);
+    box-shadow:0 20px 50px rgba(0,85,218,0.12);
+}
+
+.feature-icon{
+    width:58px;
+    height:58px;
+    border-radius:16px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:18px;
+    background:linear-gradient(135deg, rgba(0,85,218,0.22), rgba(42,123,239,0.12));
+    border:1px solid rgba(115,174,255,0.22);
+}
+
+.feature-icon i{
+    color:var(--teal);
+    font-size:1.3rem;
+}
+
+.feature-card-mini h4{
+    color:#0b2547;
+    font-size:1.1rem;
+    font-weight:800;
+}
+
+.feature-card-mini p{
+    color:#4B627A;
+    font-size:0.95rem;
+    line-height:1.7;
+}
+
+#tracker-features .section-head .s-title,
+#tracker-features .section-head .s-title span{
+    color: #fff !important;
+}
+
+#tracker-features .section-head .s-title .ht{
+    color: #fff !important;
+}
+
+#tracker-features .section-head .s-title{
+    background: linear-gradient(90deg, #73AEFF, #2A7BEF, #0055DA);
+    -webkit-background-clip:text;
+    background-clip:text;
+    color:transparent;
+}
+
+@media(max-width:991px){
+
+    #tracker-features{
+        padding:80px 0;
+    }
+
+    .feature-grid{
+        grid-template-columns:1fr;
+        margin-top:20px;
+    }
+}
+
+
+
+
+#get-tracking{
+    padding:100px 0;
+    background:#0b1220;
+}
+
+.tracking-sub{
+    max-width:500px;
+    margin:15px auto 0;
+    color:#94a3b8;
+    line-height:1.8;
+}
+
+.tracking-flow{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:24px;
+    margin-top:60px;
+}
+.tracking-step{
+    flex:1;
+    max-width:320px;
+
+    background:
+    radial-gradient(
+        circle at top left,
+        rgba(59,130,246,.18),
+        transparent 70%
+    ),
+    linear-gradient(
+        135deg,
+        rgba(10,25,45,.95),
+        rgba(5,15,30,.98)
+    );
+
+    border:1px solid rgba(59,130,246,.15);
+
+    border-radius:24px;
+    padding:30px 25px;
+
+    text-align:center;
+    transition:.35s ease;
+
+    position:relative;
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+}
+
+.tracking-step::before{
+    content:'';
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    top:-110px;
+    right:-110px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(59,130,246,.12),
+        transparent 70%
+    );
+}
+
+.tracking-step:hover{
+    transform:translateY(-8px);
+
+    border-color:rgba(59,130,246,.35);
+
+    box-shadow:
+    0 20px 45px rgba(59,130,246,.18);
+}
+
+.tracking-icon{
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #3b82f6,
+        #1d4ed8
+    );
+
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:1.8rem;
+
+    box-shadow:
+    0 10px 25px rgba(59,130,246,.30);
+}
+
+.step-no{
+    color:#60a5fa;
+}
+
+
+.flow-line{
+    width:70px;
+    height:2px;
+
+    background:
+    linear-gradient(
+        90deg,
+        transparent,
+        #3b82f6,
+        transparent
+    );
+}
+
+.tracking-note{
+    margin-top:50px;
+    text-align:center;
+    color:#60a5fa;
+    font-size:.9rem;
+    font-weight:600;
+}
+
+.tracking-note strong{
+    color:#fff;
+}
+
+.tracking-note i{
+    margin-right:8px;
+}
+#tracker-plans,
+/* #how{
+    background:
+    radial-gradient(circle at top right,
+    rgba(220,38,38,.08),
+    transparent 40%),
+    #0b1120;
+    padding:100px 0;
+} */
+
+
+/* =====================================================
+   HOW IT WORKS
+===================================================== */
+
+#how{
+    padding:80px 0;
+    position:relative;
+    overflow:hidden;
+
+    background:
+        radial-gradient(circle at top right,
+            rgba(42,123,239,.12),
+            transparent 45%
+        ),
+        radial-gradient(circle at bottom left,
+            rgba(0,85,218,.08),
+            transparent 50%
+        ),
+        #071A33;
+}
+
+#how::before{
+    content:'';
+    position:absolute;
+    top:-140px;
+    right:-140px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(42,123,239,.18),
+        transparent 70%
+    );
+}
+
+/* Blue/light themed overrides for HOW timeline */
+#how .s-title,
+#how .hm,
+#how .ht{
+    color: #fff !important;
+}
+#how .timeline-item{
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(0,85,218,0.18);
+}
+#how .timeline-item:hover{
+    border-color: rgba(42,123,239,0.35);
+}
+#how .timeline-num{
+    background: linear-gradient(135deg, #0055DA, #2A7BEF);
+}
+#how .timeline-item p,
+#how .timeline-item h5{
+    color:#fff;
+}
+#how .gps-demo-card{
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(0,85,218,0.18);
+    backdrop-filter: blur(18px);
+}
+#how .gps-top{
+    color: var(--mint);
+}
+#how .gps-map-icon{
+    color: var(--mint);
+}
+#how .gps-stat{
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.06);
+}
+#how .gps-stat span,
+#how .gps-stat strong{
+    color:#fff;
+}
+#how .gps-stat .online{
+    color:#7ADAA5;
+}
+
+.timeline-item{
+    display:flex;
+    gap:20px;
+    margin-bottom:24px;
+    padding:22px;
+    border-radius:18px;
+    background:linear-gradient(
+        135deg,
+        rgba(35,10,10,.88),
+        rgba(15,15,15,.95)
+    );
+    border:1px solid rgba(220,38,38,.12);
+    transition:.3s;
+}
+
+.timeline-item:hover{
+    transform:translateY(-4px);
+    border-color:rgba(220,38,38,.25);
+}
+
+.timeline-num{
+    min-width:58px;
+    width:58px;
+    height:58px;
+
+    border-radius:16px;
+
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:#fff;
+    font-weight:800;
+    font-size:1rem;
+
+    box-shadow:0 10px 25px rgba(59,130,246,.25);
+}
+
+.timeline-item h5{
+    color:#fff;
+    margin-bottom:8px;
+    font-size:1.1rem;
+}
+
+.timeline-item p{
+    margin:0;
+    color:rgba(255,255,255,.65);
+    line-height:1.7;
+    font-size:.92rem;
+}
+
+/* GPS CARD */
+
+.gps-demo-card{
+    padding:35px;
+    border-radius:24px;
+    background:linear-gradient(
+        135deg,
+        rgba(35,10,10,.92),
+        rgba(15,15,15,.95)
+    );
+    border:1px solid rgba(220,38,38,.12);
+    backdrop-filter:blur(20px);
+}
+
+.gps-top{
+    display:flex;
+    align-items:center;
+    color:#22c55e;
+    font-size:.85rem;
+    font-weight:700;
+    letter-spacing:1px;
+    margin-bottom:30px;
+}
+
+.live-dot{
+    width:10px;
+    height:10px;
+    border-radius:50%;
+    background:#22c55e;
+    margin-right:10px;
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%{opacity:1;transform:scale(1);}
+    50%{opacity:.5;transform:scale(1.3);}
+    100%{opacity:1;transform:scale(1);}
+}
+
+.gps-map-icon{
+    text-align:center;
+    font-size:5rem;
+    color:#ef4444;
+    margin:35px 0;
+}
+
+.gps-stats{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.gps-stat{
+    padding:16px;
+    border-radius:14px;
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(255,255,255,.05);
+}
+
+.gps-stat span{
+    display:block;
+    color:rgba(255,255,255,.5);
+    font-size:.8rem;
+    margin-bottom:4px;
+}
+
+.gps-stat strong{
+    color:#fff;
+    font-size:1rem;
+}
+
+.gps-stat .online{
+    color:#22c55e;
+}
+
+/* =====================================================
+   WHY RIGHTWAY
+===================================================== */
+
+/* #why{
+    padding:80px 0;
+    background:#0b0b0b;
+} */
+
+
+#why{
+    position: relative;
+    padding: 100px 0;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at top right,
+        rgba(0,85,218,.08),
+        transparent 35%),
+        radial-gradient(circle at bottom left,
+        rgba(42,123,239,.06),
+        transparent 40%),
+        var(--body-bg);
+}
+
+/* Ensure WHY cards use light theme (override older red/dark rules) */
+#why .adv-card{
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0,85,218,.12) 0%,
+            rgba(42,123,239,.08) 30%,
+            transparent 75%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.95) 0%,
+            rgba(248,251,255,0.92) 100%
+        );
+    border: 1px solid var(--border);
+}
+
+#why .adv-card i{
+    background:linear-gradient(
+        135deg,
+        var(--teal),
+        var(--teal-lt)
+    );
+}
+
+#why .adv-card h5{
+    color:var(--dark);
+}
+
+#why .adv-card p{
+    color:var(--muted);
+}
+
+#why .adv-card:hover{
+    border-color: rgba(0,85,218,.30);
+    box-shadow: 0 15px 35px rgba(0,85,218,.10);
+}
+
+
+#why::before{
+    content: "";
+    position: absolute;
+    top: -140px;
+    right: -140px;
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(0,85,218,.10),
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.adv-card i{
+    width:70px;
+    height:70px;
+    margin:0 auto 20px;
+    border-radius:18px;
+    background:linear-gradient(
+        135deg,
+        var(--teal),
+        var(--teal-lt)
+    );
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:1.8rem;
+    box-shadow:0 10px 30px rgba(0,85,218,.25);
+}
+
+
+.adv-card h5{
+    color:var(--dark);
+    margin-bottom:12px;
+    font-size:1.15rem;
+}
+
+.adv-card p{
+    margin:0;
+    color:var(--muted);
+    line-height:1.75;
+    font-size:.92rem;
+}
+
+.adv-card{
+    position: relative;
+    height: 100%;
+    padding: 32px 28px;
+    border-radius: 24px;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(0,85,218,.12) 0%,
+            rgba(42,123,239,.08) 30%,
+            transparent 75%
+        ),
+        linear-gradient(
+            180deg,
+            rgba(255,255,255,0.95) 0%,
+            rgba(248,251,255,0.92) 100%
+        );
+
+    border: 1px solid var(--border);
+    transition: all .35s ease;
+}
+
+.adv-card::before{
+    display: none;   /* Remove the extra glow circle */
+}
+
+.adv-card:hover{
+    transform: translateY(-8px);
+    border-color: rgba(0,85,218,.30);
+    box-shadow: 0 15px 35px rgba(0,85,218,.10);
+}
+
+/* =====================================================
+   TESTIMONIALS
+===================================================== */
+#testimonials{
+    padding:80px 0;
+    position:relative;
+    overflow:hidden;
+
+    background:var(--dark);
+}
+
+
+
+#testimonials::before{
+    content:'';
+    position:absolute;
+    top:-150px;
+    right:-150px;
+    width:350px;
+    height:350px;
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(122,218,165,.10),
+        transparent 70%
+    );
+}
+
+#testimonials::after{
+    content:'';
+    position:absolute;
+    bottom:-150px;
+    left:-150px;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+
+    background:radial-gradient(
+        circle,
+        rgba(59,130,246,.08),
+        transparent 70%
+    );
+}
+
+.review-card{
+    height:100%;
+    padding:30px;
+    border-radius:24px;
+
+    background:#ffffff;
+    border:1px solid rgba(37,99,235,.12);
+
+    box-shadow:0 10px 30px rgba(2,6,23,.05);
+
+    transition:.35s ease;
+}
+
+.review-card:hover{
+    transform:translateY(-6px);
+    border-color:rgba(37,99,235,.28);
+    box-shadow:0 18px 45px rgba(37,99,235,.10);
+}
+
+.featured-review{
+    border:1px solid rgba(37,99,235,.35);
+    box-shadow:0 0 30px rgba(37,99,235,.12);
+}
+
+.review-stars{
+    color:#3d6acc;
+    letter-spacing:3px;
+    margin-bottom:18px;
+    font-size:1rem;
+}
+
+.review-card p{
+    color:#64748b;
+    line-height:1.8;
+    margin-bottom:25px;
+    min-height:95px;
+}
+
+.review-user{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.review-avatar{
+    width:52px;
+    height:52px;
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#3b82f6,#1d4ed8);
+
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-weight:800;
+
+    box-shadow:0 10px 25px rgba(59,130,246,.25);
+}
+
+
+
+/* =====================================================
+   COMMON SECTION TITLE FIX
+===================================================== */
+#how .s-title,
+#why .s-title,
+#testimonials .s-title{
+    color:#fff !important;
+}
+
+#how .hm,
+#why .ht,
+#testimonials .hg{
+    color:#2563eb !important;
+}
+
+/* Override any later testimonial styling (set to blue like hero) */
+#testimonials{
+    background:var(--dark) !important;
+}
+
+
+#testimonials .review-card{
+    background:linear-gradient(
+        135deg,
+        rgba(115,174,255,.18),
+        rgba(42,123,239,.10)
+    ) !important;
+    border:1px solid rgba(0,85,218,.18) !important;
+}
+
+#testimonials .review-card:hover{
+    border-color:rgba(42,123,239,.35) !important;
+    box-shadow:0 18px 45px rgba(35,152,183,0.10) !important;
+}
+
+#testimonials .review-stars{
+    color:var(--gold) !important;
+}
+
+#testimonials .review-card p{
+    color:#fff !important;
+}
+
+#testimonials .review-avatar{
+    background:linear-gradient(
+        135deg,
+        rgba(0,85,218,0.95),
+        rgba(42,123,239,0.95)
+    ) !important;
+}
+/*  */
+
+/* Most specific overrides for any duplicate red styles left */
+#testimonials .review-stars,
+#testimonials .review-avatar,
+#testimonials .review-avatar span,
+#testimonials .review-card.featured-review .review-stars,
+#testimonials .review-card.featured-review .review-avatar{
+    color:var(--gold) !important;
+}
+
+#testimonials .review-avatar{
+    background:linear-gradient(
+        135deg,
+        rgba(0,85,218,0.95),
+        rgba(42,123,239,0.95)
+    ) !important;
+    box-shadow:0 12px 30px rgba(0,85,218,0.18) !important;
+}
+
+#testimonials .review-stars{
+    color:var(--gold) !important;
+}
+
+
+#testimonials .review-user h6{
+    color:#fff !important;
+}
+
+#testimonials .review-user span{
+    color:rgba(229, 234, 240, 0.55) !important;
+}
+
+
+@media (max-width:991px){
+
+    #how,
+    #why,
+    #testimonials{
+        padding:70px 0;
+    }
+
+    .gps-demo-card{
+        margin-top:20px;
+    }
+}
+
+@media (max-width:767px){
+
+    .timeline-item{
+        padding:18px;
+    }
+
+    .gps-stats{
+        grid-template-columns:1fr;
+    }
+
+    .review-card p{
+        min-height:auto;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.plan-subtitle{
+    max-width:550px;
+    margin:auto;
+    color:#94a3b8;
+}
+
+
+
+/* ==========================================
+   TRACKER PLANS
+========================================== */
+
+
+#tracker-plans{
+    padding:120px 0;
+    background:var(--body-bg);
+    position:relative;
+    overflow:hidden;
+}
+
+#tracker-plans::before{
+    content:'';
+    position:absolute;
+    top:-150px;
+    right:-150px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(0,85,218,.12), transparent 70%);
+}
+
+#tracker-plans::after{
+    content:'';
+    position:absolute;
+    bottom:-120px;
+    left:-120px;
+    width:260px;
+    height:260px;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(42,123,239,.10), transparent 70%);
+}
+
+/* ===== Tracker Plans (Light Blue Theme) override for visibility ===== */
+#tracker-plans .plan-subtitle{color:#071A33 !important;}
+#tracker-plans .modern-plan-card,
+#tracker-plans .modern-plan-card.featured{
+    background:var(--card-bg);
+    border:1.5px solid var(--border);
+    box-shadow:0 15px 40px rgba(0,85,218,0.08);
+}
+#tracker-plans .modern-plan-card.featured{
+    border:1.5px solid rgba(0,85,218,0.35);
+}
+#tracker-plans .plan-tag{color:var(--teal-lt);background:rgba(0,85,218,.08);border:1px solid rgba(0,85,218,.18)}
+#tracker-plans .modern-plan-card h3{color:var(--text)}
+#tracker-plans .modern-plan-card li{color:var(--text);opacity:.9}
+#tracker-plans .modern-plan-card li i{color:var(--teal-lt)}
+#tracker-plans .plan-btn-modern{background:linear-gradient(135deg,var(--accent),var(--teal-lt));color:#fff}
+#tracker-plans .tracker-offer{background:var(--card-bg);border:1.5px solid var(--border)}
+#tracker-plans .offer-label{color:var(--teal-lt)}
+#tracker-plans .tracker-offer h4{color:var(--text)}
+#tracker-plans .tracker-offer p{color:var(--muted)}
+#tracker-plans .offer-price small{color:rgba(75,98,122,.7)}
+#tracker-plans .offer-price .price{color:var(--text)}
+
+#tracker-plans .offer-btn{background:linear-gradient(135deg,var(--accent),var(--teal-lt));color:#fff}
+
+#tracker-plans::before{
+    content:'';
+    position:absolute;
+    top:-150px;
+    right:-150px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.12),
+            transparent 70%
+        );
+}
+
+.plan-subtitle{
+    color:rgba(255,255,255,.65);
+    max-width:650px;
+    margin:15px auto 0;
+    line-height:1.8;
+}
+
+/* =========================
+   PLAN CARDS
+========================= */
+
+.modern-plan-card{
+    position:relative;
+    overflow:hidden;
+
+    height:100%;
+    padding:40px 35px;
+
+    border-radius:28px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(59,130,246,.18),
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(12,24,45,.96),
+            rgba(10,10,10,.98)
+        );
+
+    border:1px solid rgba(59,130,246,.18);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s ease;
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.35);
+}
+
+.modern-plan-card::before{
+    content:'';
+
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    top:-100px;
+    right:-100px;
+
+    border-radius:50%;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(59,130,246,.12),
+            transparent 70%
+        );
+}
+
+.modern-plan-card:hover{
+    transform:translateY(-10px);
+
+    border-color:rgba(59,130,246,.4);
+
+    box-shadow:
+        0 20px 50px rgba(59,130,246,.15);
+}
+
+/* Featured Card */
+
+.modern-plan-card.featured{
+    border:1px solid rgba(96,165,250,.4);
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(96,165,250,.25),
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(15,30,55,.98),
+            rgba(10,10,10,.98)
+        );
+
+    transform:scale(1.04);
+}
+
+.modern-plan-card.featured:hover{
+    transform:scale(1.04) translateY(-10px);
+}
+
+/* =========================
+   TEXT
+========================= */
+
+.plan-tag{
+    display:inline-block;
+
+    padding:8px 16px;
+
+    border-radius:50px;
+
+    background:rgba(59,130,246,.12);
+    border:1px solid rgba(59,130,246,.2);
+
+    color:#60a5fa;
+    font-size:.8rem;
+    font-weight:700;
+
+    margin-bottom:25px;
+}
+
+.plan-tag.premium{
+    background:rgba(96,165,250,.15);
+    color:#93c5fd;
+}
+
+.modern-plan-card h3{
+    color:#fff;
+    font-size:2rem;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+.modern-plan-card ul{
+    list-style:none;
+    padding:0;
+    margin:0 0 30px;
+}
+
+.modern-plan-card li{
+    color:rgba(255,255,255,.75);
+    margin-bottom:14px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.modern-plan-card li i{
+    color:#60a5fa;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.plan-btn-modern{
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+
+    width:100%;
+
+    padding:14px 20px;
+
+    border-radius:14px;
+
+    text-decoration:none;
+
+    color:#fff;
+    font-weight:700;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b82f6,
+            #1d4ed8
+        );
+
+    transition:.3s;
+}
+
+.plan-btn-modern:hover{
+    transform:translateY(-2px);
+    color:#fff;
+}
+
+/* =========================
+   OFFER CARD
+========================= */
+
+.tracker-offer{
+    margin-top:70px;
+
+    padding:35px;
+
+    border-radius:28px;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(59,130,246,.15),
+            transparent 70%
+        ),
+        linear-gradient(
+            135deg,
+            rgba(12,24,45,.95),
+            rgba(10,10,10,.98)
+        );
+
+    border:1px solid rgba(59,130,246,.18);
+
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:30px;
+
+    backdrop-filter:blur(20px);
+}
+
+.offer-label{
+    color:#60a5fa;
+    font-size:.85rem;
+    font-weight:700;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+.tracker-offer h4{
+    color:#fff;
+    margin:10px 0;
+}
+
+.tracker-offer p{
+    color:rgba(255,255,255,.65);
+    margin:0;
+}
+
+.offer-price small{
+    display:block;
+    color:rgba(255,255,255,.45);
+    text-decoration:line-through;
+}
+
+.offer-price .price{
+    font-size:2.4rem;
+    font-weight:800;
+    color:#fff;
+}
+
+.offer-badge{
+    color:#60a5fa;
+    font-weight:700;
+}
+
+.offer-btn{
+    padding:14px 26px;
+    border-radius:14px;
+
+    text-decoration:none;
+    font-weight:700;
+    color:#fff;
+
+    background:
+        linear-gradient(
+            135deg,
+            #3b82f6,
+            #1d4ed8
+        );
+}
+
+.offer-btn:hover{
+    color:#fff;
+}
+
+@media(max-width:991px){
+
+    .tracker-offer{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .modern-plan-card.featured{
+        transform:none;
+    }
+
+    .modern-plan-card.featured:hover{
+        transform:translateY(-10px);
+    }
+}
+
+/* ==========================================
+   GET TRACKING SECTION
+========================================== */
+
+#get-tracking{
+    position:relative;
+    overflow:hidden;
+    padding:120px 0;
+    background:
+        radial-gradient(circle at top right,
+        rgba(52, 59, 80, 0.08),
+        transparent 35%),
+        radial-gradient(circle at bottom left,
+        rgba(67, 32, 194, 0.05),
+        transparent 35%),
+        #2b38e7;
+}
+
+/* decorative glows */
+
+#get-tracking::before{
+    content:'';
+    position:absolute;
+    top:-140px;
+    right:-140px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(220,38,38,.08),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+#get-tracking::after{
+    content:'';
+    position:absolute;
+    bottom:-140px;
+    left:-140px;
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(220,38,38,.05),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+/* ---------- Heading ---------- */
+
+#get-tracking .s-title{
+    color:#fff;
+}
+
+#get-tracking .s-title .ht{
+    color:#fff;
+}
+
+.tracking-sub{
+    max-width:520px;
+    margin:16px auto 0;
+    color:rgba(255,255,255,.65);
+    line-height:1.8;
+    font-size:.95rem;
+}
+
+/* ---------- Steps Layout ---------- */
+
+.tracking-flow{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:22px;
+    margin-top:55px;
+    position:relative;
+    z-index:2;
+}
+
+/* ---------- Step Card ---------- */
+.tracking-step{
+    flex:1;
+    max-width:320px;
+
+    background:
+    radial-gradient(
+        circle at top left,
+        rgba(59,130,246,.18),
+        transparent 70%
+    ),
+    linear-gradient(
+        135deg,
+        rgba(10,25,45,.95),
+        rgba(5,15,30,.98)
+    );
+
+    border:1px solid rgba(59,130,246,.15);
+
+    border-radius:24px;
+    padding:30px 25px;
+
+    text-align:center;
+    transition:.35s ease;
+
+    position:relative;
+    overflow:hidden;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.25);
+}
+
+.tracking-step::before{
+    content:'';
+    position:absolute;
+
+    width:220px;
+    height:220px;
+
+    top:-110px;
+    right:-110px;
+
+    border-radius:50%;
+
+    background:
+    radial-gradient(
+        circle,
+        rgba(59,130,246,.12),
+        transparent 70%
+    );
+}
+
+.tracking-step:hover{
+    transform:translateY(-8px);
+
+    border-color:rgba(59,130,246,.35);
+
+    box-shadow:
+    0 20px 45px rgba(59,130,246,.18);
+}
+
+.tracking-icon{
+    width:70px;
+    height:70px;
+
+    margin:auto;
+
+    border-radius:18px;
+
+    background:
+    linear-gradient(
+        135deg,
+        #3b82f6,
+        #1d4ed8
+    );
+
+    color:#fff;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:1.8rem;
+
+    box-shadow:
+    0 10px 25px rgba(59,130,246,.30);
+}
+
+.step-no{
+    color:#60a5fa;
+}
+/* ---------- Step Number ---------- */
+
+.step-no{
+    display:inline-block;
+    margin-bottom:12px;
+    color:#ef4444;
+    font-size:.78rem;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+/* ---------- Text ---------- */
+
+.tracking-step h4{
+    color:#fff;
+    font-size:1.15rem;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.tracking-step p{
+    color:rgba(255,255,255,.65);
+    font-size:.9rem;
+    line-height:1.75;
+    margin:0;
+}
+
+/* ---------- Connector Line ---------- */
+
+.flow-line{
+    width:70px;
+    height:2px;
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(239,68,68,.7),
+        transparent
+    );
+    flex-shrink:0;
+}
+
+/* ---------- Bottom Note ---------- */
+
+.tracking-note{
+    margin:55px auto 0;
+    max-width:760px;
+    text-align:center;
+
+    padding:18px 25px;
+    border-radius:18px;
+
+    background:rgba(255,255,255,.03);
+    border:1px solid rgba(220,38,38,.12);
+
+    color:rgba(255,255,255,.75);
+    font-size:.92rem;
+    font-weight:500;
+    line-height:1.7;
+}
+
+.tracking-note strong{
+    color:#22c55e;
+}
+
+.tracking-note i{
+    margin-right:8px;
+    color:#ef4444;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width:991px){
+
+    .tracking-flow{
+        flex-direction:column;
+        gap:18px;
+    }
+
+    .flow-line{
+        width:2px;
+        height:40px;
+        background:linear-gradient(
+            180deg,
+            transparent,
+            rgba(239,68,68,.7),
+            transparent
+        );
+    }
+
+    .tracking-step{
+        max-width:100%;
+        width:100%;
+    }
+}
+
+@media (max-width:768px){
+
+    #get-tracking{
+        padding:90px 0;
+    }
+
+    .tracking-step{
+        padding:24px 20px;
+    }
+
+    .tracking-icon{
+        width:64px;
+        height:64px;
+        font-size:1.5rem;
+    }
+}
+
+/* PLAN CARDS */
+
+.modern-plan-card{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    padding:35px;
+    height:100%;
+    transition:.4s;
+}
+
+.modern-plan-card:hover{
+    transform:translateY(-8px);
+}
+
+.modern-plan-card.featured{
+    border:1px solid rgba(220,38,38,.4);
+    box-shadow:0 0 35px rgba(220,38,38,.15);
+}
+
+.plan-tag{
+    display:inline-block;
+    background:#1f2937;
+    color:#fff;
+    padding:6px 15px;
+    border-radius:50px;
+    margin-bottom:20px;
+    font-size:.75rem;
+}
+
+.premium{
+    background:#dc2626;
+}
+
+.modern-plan-card h3{
+    color:#fff;
+    font-weight:800;
+    margin-bottom:25px;
+}
+
+.modern-plan-card ul{
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.modern-plan-card ul li{
+    color:#d1d5db;
+    margin-bottom:14px;
+}
+
+.modern-plan-card i{
+    color:#ef4444;
+    margin-right:10px;
+}
+
+.plan-btn-modern{
+    display:block;
+    margin-top:25px;
+    text-align:center;
+    padding:14px;
+    border-radius:12px;
+    background:#dc2626;
+    color:#fff;
+    text-decoration:none;
+    font-weight:700;
+}
+
+/* OFFER */
+
+.tracker-offer{
+    background:#111827;
+    border:1px solid rgba(220,38,38,.2);
+    border-radius:24px;
+    padding:30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.offer-label{
+    color:#ef4444;
+    font-size:.75rem;
+    letter-spacing:2px;
+}
+
+.tracker-offer h4{
+    color:#fff;
+}
+
+.tracker-offer p{
+    color:#94a3b8;
+}
+
+.offer-price small{
+    color:#64748b;
+    text-decoration:line-through;
+}
+
+.offer-price .price{
+    font-size:2rem;
+    color:#fff;
+    font-weight:800;
+}
+
+.offer-badge{
+    background:#dc2626;
+    color:#fff;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:.75rem;
+}
+
+.offer-btn{
+    background:#dc2626;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 28px;
+    border-radius:12px;
+}
+
+/* TIMELINE */
+
+.timeline-item{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.timeline-num{
+    min-width:60px;
+    height:60px;
+    background:#dc2626;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    font-weight:800;
+}
+
+.timeline-item h5{
+    color:#fff;
+    margin-bottom:6px;
+}
+
+.timeline-item p{
+    color:#94a3b8;
+    margin:0;
+}
+
+/* GPS CARD */
+
+.gps-demo-card{
+    background:#111827;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:24px;
+    padding:35px;
+}
+
+.gps-top{
+    color:#ef4444;
+    font-weight:700;
+    margin-bottom:25px;
+}
+
+.live-dot{
+    width:10px;
+    height:10px;
+    background:#22c55e;
+    border-radius:50%;
+    display:inline-block;
+    margin-right:8px;
+}
+
+.gps-map-icon{
+    text-align:center;
+    font-size:5rem;
+    color:#ef4444;
+    margin:30px 0;
+}
+
+.gps-stats{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:15px;
+}
+
+.gps-stat{
+    background:#0f172a;
+    border-radius:12px;
+    padding:15px;
+}
+
+.gps-stat span{
+    color:#94a3b8;
+    display:block;
+    margin-bottom:6px;
+}
+
+.gps-stat strong{
+    color:#fff;
+}
+
+.online{
+    color:#22c55e !important;
+}
+
+
+#why{
+    background:
+        radial-gradient(circle at top right,
+        rgba(0,85,218,.08),
+        transparent 35%),
+        radial-gradient(circle at bottom left,
+        rgba(42,123,239,.06),
+        transparent 40%),
+        var(--body-bg);
+    padding:100px 0;
+}
+
+/* 
+.adv-card{
+    height:100%;
+    background:#111827;
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:20px;
+    padding:28px;
+    text-align:center;
+    transition:.35s;
+}
+
+.adv-card:hover{
+    transform:translateY(-8px);
+    border-color:rgba(220,38,38,.4);
+}
+
+.adv-card i{
+    font-size:2rem;
+    color:#ef4444;
+    margin-bottom:15px;
+}
+
+.adv-card h5{
+    color:#fff;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.adv-card p{
+    color:#94a3b8;
+    margin:0;
+    line-height:1.7;
+} */
+
+
+/* WHY RIGHTWAY CARDS */
+.adv-card{
+    position: relative;
+    height: 100%;
+    padding: 32px 28px;
+    border-radius: 24px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at top right,
+        rgba(220,38,38,.16),
+        transparent 55%),
+        linear-gradient(
+            145deg,
+            rgba(20,20,20,.96),
+            rgba(11,17,32,.98)
+        );
+    border: 1px solid rgba(220,38,38,.12);
+    transition: all .35s ease;
+}
+
+.adv-card::before{
+    content: "";
+    position: absolute;
+    top: -70px;
+    right: -70px;
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        rgba(239,68,68,.18),
+        transparent 72%
+    );
+    pointer-events: none;
+}
+
+.adv-card:hover{
+    transform: translateY(-8px);
+    border-color: rgba(239,68,68,.3);
+    box-shadow: 0 18px 45px rgba(220,38,38,.15);
+}
+
+.adv-card i{
+    width: 65px;
+    height: 65px;
+    margin-bottom: 22px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.7rem;
+    color: #fff;
+    background: linear-gradient(
+        135deg,
+        #0055DA,
+        #2A7BEF
+    );
+    box-shadow: 0 10px 30px rgba(0,85,218,.25);
+}
+
+
+.adv-card h5{
+    color: #fff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.adv-card p{
+    color: rgba(255,255,255,.65);
+    line-height: 1.8;
+    margin: 0;
+    font-size: .94rem;
+}
+
+
+
+#testimonials{
+    background:var(--cream);
+    padding:100px 0;
+}
+
+.review-card{
+    height:100%;
+    background:#111827;
+    border:1px solid rgba(255,255,255,.06);
+    border-radius:24px;
+    padding:30px;
+    transition:.35s;
+}
+
+.review-card:hover{
+    transform:translateY(-8px);
+}
+
+.featured-review{
+    border-color:rgba(220,38,38,.4);
+    box-shadow:0 0 30px rgba(220,38,38,.12);
+}
+
+.review-stars{
+    color:#ef4444;
+    letter-spacing:3px;
+    margin-bottom:20px;
+}
+
+.review-card p{
+    color:#cbd5e1;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.review-user{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.review-avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#dc2626;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:700;
+}
+
+.review-user h6{
+    color:#fff;
+    margin:0;
+}
+
+.review-user span{
+    color:#94a3b8;
+    font-size:.85rem;
+}
+
+
+
+/* ===== GALLERY ===== */
+
+.gallery-tab{
+  font-family:'Source Sans 3',sans-serif;
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  background:rgba(255,255,255,.03);
+ /* border:1px solid rgba(255,255,255,.08); */
+   border-color:#0055DA;
+
+    color:#2563eb;
+  border-radius:50px;
+  padding:.65rem 1.4rem;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.gallery-tab:hover{
+    border-color:#2563eb;
+    color:#2563eb;
+}
+
+.gallery-tab.active{
+    background:#2563eb;
+    border-color:#2563eb;
+    color:#fff;
+}
+
+.g-item{
+  cursor:pointer;
+  border-radius:20px;
+  overflow:hidden;
+  background:rgba(255,255,255,.03);
+  border:1px solid rgba(255,255,255,.08);
+  transition:.35s;
+  height:100%;
+}
+
+.g-item:hover{
+    transform:translateY(-6px);
+    border-color:#2563eb;
+    box-shadow:0 20px 50px rgba(37,99,235,.18);
+}
+.g-item img{
+  width:100%;
+  height:260px;
+  object-fit:cover;
+  display:block;
+  transition:.4s;
+}
+
+.g-item:hover img{
+  transform:scale(1.06);
+}
+
+.g-item-label{
+  padding:1rem;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:.5rem;
+}
+
+.g-item-label span:first-child{
+  font-family:'Source Sans 3',sans-serif;
+  font-size:.75rem;
+  font-weight:700;
+  color:#fff;
+  letter-spacing:1px;
+}
+
+.g-item-cat{
+    font-size:.55rem;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+
+    color:#2563eb;
+
+    background:rgba(37,99,235,.08);
+    border:1px solid rgba(37,99,235,.20);
+
+    border-radius:4px;
+    padding:.15rem .45rem;
+    white-space:nowrap;
+}
+
+@media(max-width:768px){
+  .g-item img{
+    height:200px;
+  }
+}
+
+
+/* ================= CTA ================= */
+
+.cta-section{
+  padding:100px 0;
+  background:
+  radial-gradient(circle at top left,
+  rgba(0,255,200,.08),
+  transparent 40%),
+
+  radial-gradient(circle at bottom right,
+  rgba(0,150,255,.08),
+  transparent 40%),
+
+  #07131a;
+}
+
+.cta-box{
+  position:relative;
+  overflow:hidden;
+  text-align:center;
+
+  padding:70px 40px;
+
+  border-radius:30px;
+
+  background:
+  linear-gradient(
+  135deg,
+  rgba(13,29,36,.95),
+  rgba(7,18,24,.98));
+
+  border:1px solid rgba(122,218,165,.15);
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,.35);
+}
+
+.cta-box::before{
+  content:"";
+  position:absolute;
+
+  width:350px;
+  height:350px;
+
+  top:-150px;
+  right:-100px;
+
+  border-radius:50%;
+
+  background:
+  radial-gradient(
+  circle,
+  rgba(122,218,165,.15),
+  transparent);
+
+  pointer-events:none;
+}
+
+.cta-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+
+  padding:8px 18px;
+
+  border-radius:40px;
+
+  background:rgba(122,218,165,.1);
+
+  border:1px solid rgba(122,218,165,.25);
+
+  color:var(--mint);
+
+  font-size:.72rem;
+  font-weight:700;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.cta-heading{
+  margin-top:25px;
+  margin-bottom:18px;
+
+  font-size:clamp(2rem,4vw,4rem);
+  font-weight:900;
+
+  color:#fff;
+
+  line-height:1.1;
+}
+
+.cta-heading span{
+  color:var(--mint);
+}
+
+.cta-text{
+  max-width:700px;
+  margin:auto;
+
+  color:rgba(255,255,255,.65);
+
+  line-height:1.8;
+  font-size:1rem;
+}
+
+.cta-buttons{
+  margin-top:35px;
+
+  display:flex;
+  justify-content:center;
+  gap:16px;
+  flex-wrap:wrap;
+}
+
+
+/* ================= CONTACT ================= */
+
+
+.contact-section{
+    padding:100px 0;
+    background:#ffffff;
+    position:relative;
+    overflow:hidden;
+}
+
+.contact-section::before{
+    content:'';
+    position:absolute;
+    top:-180px;
+    right:-180px;
+    width:380px;
+    height:380px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(37,99,235,.08),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+.contact-section::after{
+    content:'';
+    position:absolute;
+    bottom:-150px;
+    left:-150px;
+    width:320px;
+    height:320px;
+    border-radius:50%;
+    background:radial-gradient(
+        circle,
+        rgba(59,130,246,.06),
+        transparent 70%
+    );
+    pointer-events:none;
+}
+
+/* =====================================================
+   SECTION TITLE
+===================================================== */
+
+#contact .s-title{
+    color:#0f172a;
+}
+
+#contact .s-title .ht{
+    color:#2563eb;
+}
+
+/* =====================================================
+   LAYOUT
+===================================================== */
+
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:420px 1fr;
+    gap:30px;
+    position:relative;
+    z-index:2;
+}
+
+.contact-info{
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+}
+
+/* =====================================================
+   CONTACT INFO CARDS
+===================================================== */
+
+.contact-card{
+    display:flex;
+    gap:18px;
+    align-items:flex-start;
+
+     padding:14px 16px;
+    border-radius:18px;
+
+    background:#ffffff;
+
+    border:1px solid rgba(37,99,235,.12);
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,.04);
+
+    transition:.35s ease;
+}
+
+
+
+
+.contact-card:hover{
+    transform:translateY(-6px);
+
+    border-color:rgba(37,99,235,.30);
+
+    box-shadow:
+        0 18px 45px rgba(37,99,235,.10);
+}
+
+.contact-icon{
+    width:56px;
+    height:56px;
+    min-width:56px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:18px;
+
+    background:linear-gradient(
+        135deg,
+        #3b82f6,
+        #1d4ed8
+    );
+
+    color:#fff;
+    font-size:1.25rem;
+
+    box-shadow:
+        0 12px 25px rgba(59,130,246,.25);
+}
+
+.contact-label{
+    color:#2563eb;
+
+    font-size:.72rem;
+    font-weight:700;
+
+    letter-spacing:2px;
+    text-transform:uppercase;
+
+    margin-bottom:6px;
+}
+
+.contact-value,
+.contact-value a{
+    color:#0f172a;
+    text-decoration:none;
+
+    font-size:.95rem;
+    font-weight:500;
+
+    line-height:1.8;
+
+    transition:.3s;
+}
+
+.contact-value a:hover{
+    color:#2563eb;
+}
+
+/* =====================================================
+   CONTACT FORM
+===================================================== */
+
+.contact-form-box{
+    padding:40px;
+
+    border-radius:30px;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(59,130,246,.10),
+            transparent 40%
+        ),
+        #ffffff;
+
+    border:1px solid rgba(37,99,235,.14);
+
+    box-shadow:
+        0 20px 45px rgba(37,99,235,.08);
+}
+
+.form-field{
+    width:100%;
+
+    background:#f8fbff;
+
+    border:1px solid rgba(37,99,235,.12);
+
+    color:#0f172a;
+
+    padding:15px 18px;
+
+    border-radius:14px;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+.form-field::placeholder{
+    color:#64748b;
+}
+
+.form-field:focus{
+    border-color:#3b82f6;
+
+    background:#ffffff;
+
+    box-shadow:
+        0 0 0 4px rgba(59,130,246,.12);
+}
+
+select.form-field{
+    color:#0f172a;
+}
+
+textarea.form-field{
+    resize:none;
+}
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.contact-btn{
+    width:100%;
+
+    border:none;
+
+    padding:15px 30px;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        #3b82f6,
+        #1d4ed8
+    );
+
+    color:#fff;
+
+    font-weight:700;
+
+    transition:.35s ease;
+}
+
+.contact-btn:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+        0 15px 35px rgba(59,130,246,.28);
+}
+
+.contact-btn i{
+    margin-left:8px;
+}
+
+/* =====================================================
+   MAP CARD
+===================================================== */
+
+.contact-map-card{
+    margin-top:25px;
+
+    background:#ffffff;
+
+    border:1px solid rgba(37,99,235,.12);
+
+    border-radius:24px;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 10px 30px rgba(15,23,42,.05);
+}
+
+.contact-map-header{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
+    padding:18px 22px;
+
+    color:#0f172a;
+
+    font-size:.9rem;
+    font-weight:700;
+
+    border-bottom:1px solid rgba(37,99,235,.10);
+}
+
+.contact-map-header i{
+    color:#2563eb;
+}
+
+.contact-map-card iframe{
+    width:100%;
+    height:260px;
+    border:0;
+    display:block;
+}
+
+.location-address{
+    padding:18px 22px;
+
+    color:#64748b;
+
+    font-size:.92rem;
+    line-height:1.8;
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:991px){
+
+    .contact-wrapper{
+        grid-template-columns:1fr;
+    }
+
+    .contact-form-box{
+        padding:30px;
+    }
+}
+
+@media(max-width:767px){
+
+    .contact-section{
+        padding:80px 0;
+    }
+
+    .contact-card{
+        padding:18px;
+    }
+
+    .contact-icon{
+        width:50px;
+        height:50px;
+        min-width:50px;
+    }
+
+    .contact-form-box{
+        padding:25px;
+    }
+}
+
+/* ================= FOOTER ================= */
+.footer-section{
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(59,130,246,.15),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom left,
+            rgba(37,99,235,.12),
+            transparent 40%
+        ),
+        #1B4B8C;
+
+    border-top:1px solid rgba(115,174,255,.15);
+    padding-top:80px;
+}
+
+.footer-top{
+  display:grid;
+  grid-template-columns:
+  1.5fr
+  1fr
+  1fr
+  1.2fr;
+
+  gap:50px;
+}
+
+.footer-logo{
+  font-size:2rem;
+  font-weight:900;
+  color:#fff;
+  letter-spacing:2px;
+}
+
+.footer-logo span{
+  color:var(--mint);
+}
+
+.footer-desc{
+  margin-top:20px;
+  max-width:320px;
+
+  color:rgba(255,255,255,.55);
+
+  line-height:1.9;
+}
+
+.footer-title{
+  color:#fff;
+  font-size:1rem;
+  margin-bottom:20px;
+  font-weight:700;
+}
+
+.footer-link{
+  display:block;
+
+  color:rgba(255,255,255,.55);
+
+  text-decoration:none;
+
+  margin-bottom:12px;
+
+  transition:.3s;
+}
+
+.footer-link:hover{
+  color:var(--mint);
+  transform:translateX(5px);
+}
+
+.footer-contact{
+  color:rgba(255,255,255,.55);
+
+  line-height:1.8;
+
+  display:flex;
+  gap:10px;
+
+  align-items:flex-start;
+}
+
+.footer-contact i{
+  color:var(--mint);
+  margin-top:4px;
+}
+
+.footer-social{
+  display:flex;
+  gap:12px;
+  margin-top:25px;
+}
+
+.footer-social a{
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.15);
+    color: #FFFFFF;
+    border-radius: 50%;
+    transition: 0.3s;
+}
+
+.footer-social a:hover{
+    background: #FFFFFF;
+    color: #12315D;
+    transform: translateY(-3px);
+}
+
+.footer-bottom{
+  margin-top:60px;
+
+  padding:25px 0;
+
+  border-top:1px solid rgba(255,255,255,.08);
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:15px;
+
+  color:rgba(255,255,255,.4);
+  font-size:.9rem;
+}
+
+.footer-policy{
+  display:flex;
+  gap:25px;
+}
+
+.footer-policy a{
+  color:rgba(255,255,255,.4);
+  text-decoration:none;
+}
+
+.footer-policy a:hover{
+  color:var(--mint);
+}
+
+@media(max-width:991px){
+
+.footer-top{
+  grid-template-columns:1fr 1fr;
+}
+
+}
+
+@media(max-width:767px){
+
+.footer-top{
+  grid-template-columns:1fr;
+}
+
+.footer-bottom{
+  flex-direction:column;
+  text-align:center;
+}
+
+}
+    /* Feature highlight section */
+    #tracker-features{background:var(--cream);padding:100px 0}
+    .feat-group-title{font-family:var(--ss3);font-size:1.35rem;font-weight:900;color:var(--dark);margin-bottom:0.3rem}
+    .feat-group-sub{font-family:var(--ss3);font-size:0.88rem;font-weight:400;color:var(--muted);line-height:1.7;margin-bottom:1.6rem}
+    .feat-item{display:flex;align-items:center;gap:0.75rem;padding:0.72rem 0;border-bottom:1px solid rgba(35,152,183,0.1)}
+    .feat-item:last-child{border-bottom:none}
+    .feat-item-dot{width:8px;height:8px;border-radius:50%;background:var(--teal);flex-shrink:0}
+    .feat-item-text{font-family:var(--ss3);font-size:0.88rem;font-weight:600;color:var(--dark)}
+    .app-mockup{background:var(--dark);border-radius:22px;padding:1.8rem;border:1.5px solid rgba(122,218,165,0.15);position:relative;overflow:hidden}
+    .app-mockup::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--mint))}
+    .app-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+    .app-title-bar{font-family:var(--ss3);font-size:0.65rem;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--mint)}
+    .app-stat-row{display:grid;grid-template-columns:repeat(2,1fr);gap:0.75rem;margin-bottom:1rem}
+    .app-stat-box{background:rgba(255,255,255,0.05);border:1px solid rgba(122,218,165,0.1);border-radius:10px;padding:0.9rem}
+    .app-stat-val{font-family:var(--ss3);font-size:1.2rem;font-weight:900;color:#fff}
+    .app-stat-key{font-family:var(--ss3);font-size:0.55rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:rgba(236,235,187,0.38);margin-top:3px}
+    .alert-item{display:flex;align-items:center;gap:0.8rem;background:rgba(255,255,255,0.04);border:1px solid rgba(122,218,165,0.1);border-radius:10px;padding:0.8rem 1rem;margin-bottom:0.6rem}
+    .alert-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.9rem;flex-shrink:0}
+    .alert-text{font-family:var(--ss3);font-size:0.78rem;font-weight:600;color:#fff}
+    .alert-time{font-family:var(--ss3);font-size:0.58rem;font-weight:400;color:rgba(236,235,187,0.35);margin-top:2px}
+    .converted-badge{display:inline-flex;align-items:center;gap:10px;background:rgba(35,152,183,0.12);border:1px solid rgba(35,152,183,0.25);border-radius:14px;padding:1.4rem 2rem;margin-top:2rem}
+    .converted-num{font-family:var(--ss3);font-size:2.4rem;font-weight:900;color:var(--teal);line-height:1}
+    .converted-text{font-family:var(--ss3);font-size:0.82rem;font-weight:600;color:var(--dark);line-height:1.4}
+
+    /* Get Tracking Steps */
+    #get-tracking{background:var(--dark);padding:100px 0}
+    .get-step{text-align:center;padding:1.5rem 1rem}
+    .get-step-num{width:64px;height:64px;border-radius:50%;background:rgba(122,218,165,0.1);border:2px solid rgba(122,218,165,0.35);display:flex;align-items:center;justify-content:center;font-family:var(--ss3);font-size:1.4rem;font-weight:900;color:var(--mint);margin:0 auto 1.1rem}
+    .get-step-title{font-family:var(--ss3);font-size:1rem;font-weight:700;color:#fff;margin-bottom:0.4rem}
+    .get-step-desc{font-family:var(--ss3);font-size:0.82rem;font-weight:300;color:rgba(236,235,187,0.45);line-height:1.65}
+    .get-step-arrow{display:flex;align-items:center;justify-content:center;color:rgba(122,218,165,0.3);font-size:1.5rem;padding-top:1rem}
+
+    @media(max-width:768px){.stat-unit{border-right:none;border-bottom:1px solid rgba(255,255,255,0.15)}.stat-unit:last-child{border-bottom:none}.tracker-feat-grid{grid-template-columns:1fr}.app-stat-row{grid-template-columns:1fr 1fr}}
+  </style>
+</head>
+<body>
+
+<div class="nav-wrap">
+  <div class="container">
+    <nav class="navbar navbar-expand-lg py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2 text-decoration-none me-4" href="#">
+        <img src="./images/logo.png" width="120" height="70" alt="Rightway Logo">
+      </a>
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+        <i class="bi bi-list" style="font-size:1.5rem;color:var(--teal);"></i>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-1 mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link-c" href="#services" >Services</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#fastag-premium" >FASTag</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#get-tracking" >Car Tracker</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#tracker-plans" >Plans</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#how" >How It Works</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#why">Why Us</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#gallery" >Gallery</a></li>
+          <li class="nav-item"><a class="nav-link-c" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn-nav-cta" href="tel:+">
+              <i class="bi bi-telephone-fill me-1"></i> Call Us
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<!-- ═══════════════════ HERO ═══════════════════ -->
+<!-- <section id="hero">
+  <div class="hero-dot-grid"></div>
+  <div class="hero-glow-a"></div>
+  <div class="hero-glow-b"></div>
+  <div class="container position-relative py-5">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6">
+        <div class="hero-eyebrow"><span class="pulse"></span> Coimbatore's Road Tech Leader</div>
+        <h1 class="hero-h1 mb-4">DRIVE<br><span class="c-mint">SMART</span><br>PAY <span class="c-gold">EASY</span></h1>
+        <p class="hero-sub mb-5">Authorized FASTag issuance &amp; AIS 140 certified GPS tracking for individuals, fleets, and commercial vehicles across Tamil Nadu.</p>
+        <div class="hero-actions d-flex flex-wrap gap-3">
+          <a href="#services" class="btn-primary-main">Explore Services</a>
+          <a href="tel:+918300355900" class="btn-ghost-main"><i class="bi bi-telephone-fill me-2"></i></a>+918300355900
+        </div>
+      </div>
+      <div class="col-lg-6 hero-cards">
+        <div class="row g-3">
+          <div class="col-6">
+            <div class="hcard">
+              <div class="hcard-label">FASTag Status</div>
+              <div class="hcard-val">ACTIVE</div>
+              <div class="hcard-sub">WALLET BALANCE ₹ 3,200</div>
+              <div class="hcard-bar"><div class="hcard-bar-fill"></div></div>
+            </div>
+          </div>
+          <div class="col-6">
+            <div class="hcard">
+              <div class="hcard-label">GPS Tracking</div>
+              <div class="live-badge mb-2"><span class="live-dot"></span>LIVE</div>
+              <div class="hcard-val" style="font-size:1.45rem;color:var(--mint);">62 km/h</div>
+              <div class="hcard-sub">TN 37 XX · NH-544 Avinashi</div>
+            </div>
+          </div>
+          <div class="col-12">
+            <div class="hcard d-flex align-items-center gap-3">
+              <div style="font-size:2.6rem;color:var(--gold);opacity:0.8;line-height:1;"><i class="bi bi-geo-alt-fill"></i></div>
+              <div>
+                <div class="hcard-label">Last Toll — NH-544 Avinashi</div>
+                <div style="font-family:var(--ss3);font-size:1.55rem;font-weight:900;color:#fff;line-height:1.1;">₹ 105 <span style="font-size:0.82rem;font-weight:400;color:rgba(255,255,255,0.38);">DEDUCTED</span></div>
+                <div class="hcard-sub">Today · 09:14 AM · Auto-pay</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <svg class="hero-wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 110" preserveAspectRatio="none">
+    <path fill="#f4f9f7" d="M0,60L48,65C96,70,192,80,288,76C384,72,480,50,576,44C672,38,768,48,864,60C960,72,1056,82,1152,76C1248,70,1344,48,1392,36L1440,24L1440,110L0,110Z"></path>
+  </svg>
+</section> -->
+
+
+
+<!-- HERO SECTION -->
+
+<!-- HERO SECTION -->
+<section id="hero-new" class="hero-new">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- Left Side -->
+            <div class="col-lg-6">
+
+                <span class="hero-badge">
+                    Coimbatore's Road Tech Leader
+                </span>
+
+                <h1 class="hero-heading">
+    DRIVE<br>
+    <span>SMART</span><br>
+    <span class="hero-pay">PAY <span class="hero-gold">EASY</span></span>
+</h1>
+
+                <p class="hero-text">
+                    Authorized FASTag issuance &amp; AIS 140 certified GPS
+                    tracking for individuals, fleets, and commercial vehicles
+                    across Tamil Nadu.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#services" class="btn-orange">
+                        Explore Services
+                    </a>
+
+                    <a href="tel:+918300355900" class="btn-dark-custom">
+                        <i class="bi bi-telephone-fill me-2"></i>
+                        +918300355900
+                    </a>
+
+                </div>
+
+            </div>
+
+          <!-- Right Side -->
+<div class="col-lg-6">
+    <div class="hero-cards">
+        <div class="row g-3">
+
+            <div class="col-6">
+                <div class="hero-card">
+                    <div class="card-label">FASTag Status</div>
+                    <div class="card-value">ACTIVE</div>
+                    <div class="card-sub">WALLET BALANCE ₹ 3,200</div>
+                    <div class="card-progress">
+                        <div class="card-progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6">
+                <div class="hero-card">
+                    <div class="card-label">GPS Tracking</div>
+
+                    <div class="live-badge">
+                        <span class="live-dot"></span>
+                        LIVE
+                    </div>
+
+                    <div class="card-value speed-value">62 km/h</div>
+                    <div class="card-sub">TN 37 XX · NH-544 Avinashi</div>
+                </div>
+            </div>
+
+            <div class="col-12">
+                <div class="hero-card hero-card-wide">
+                    <div class="location-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+
+                    <div>
+                        <div class="card-label">
+                            Last Toll — NH-544 Avinashi
+                        </div>
+
+                        <div class="card-value">
+                            ₹ 105
+                            <span class="deducted-label">
+                                DEDUCTED
+                            </span>
+                        </div>
+
+                        <div class="card-sub">
+                            Today · 09:14 AM · Auto-pay
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+    </div>
+
+</section>
+
+<!-- Stats -->
+
+
+<!-- =========================
+     FLOATING STATS SECTION
+========================= -->
+
+<section class="stats-modern">
+
+    <div class="container">
+
+        <div class="stats-wrapper">
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-credit-card"></i>
+                </div>
+                <h2>50K+</h2>
+                <p>FASTag Users</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-geo-alt"></i>
+                </div>
+                <h2>12K+</h2>
+                <p>GPS Devices</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-wifi"></i>
+                </div>
+                <h2>99.9%</h2>
+                <p>Network Uptime</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">
+                    <i class="bi bi-headset"></i>
+                </div>
+                <h2>24×7</h2>
+                <p>Support</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- service -->
+<section id="services" class="services-premium">
+
+    <div class="container">
+
+        <div class="services-header text-center">
+
+           <span class="section-badge">
+    What We Offer
+</span>
+
+<h2 class="services-title">
+    OUR <span>SERVICES</span>
+</h2>
+
+<p>
+    Complete road mobility solutions for individuals, businesses,
+    and commercial fleets across Tamil Nadu.
+</p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- FASTAG -->
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-premium-card">
+
+                    <div class="service-top">
+
+                        <div class="service-no">01</div>
+
+                        <div class="service-icon">
+                            <i class="bi bi-credit-card-2-front-fill"></i>
+                        </div>
+
+                    </div>
+
+                    <h3>FASTag Issuance</h3>
+
+<p>
+    Instant NETC-certified FASTag for all vehicle classes.
+    Linked to your bank account for fully automated,
+    contactless toll deductions at every NHAI plaza nationwide.
+</p>
+
+<div class="service-tags">
+    <span>NHAI Certified</span>
+    <span>All Banks</span>
+    <span>Instant KYC</span>
+    <span>Auto-Recharge</span>
+</div>
+
+                </div>
+
+            </div>
+
+            <!-- GPS -->
+<div class="col-md-6 col-lg-4">
+
+                <div class="service-premium-card">
+
+                    <div class="service-top">
+
+                        <div class="service-no">02</div>
+
+                        <div class="service-icon">
+                            <i class="bi bi-geo-alt-fill"></i>
+                        </div>
+
+                    </div>
+
+                   <h3>GPS Vehicle Tracking</h3>
+
+<p>
+    Real-time GPS with pan-India coverage. Monitor live
+    location, speed, geofencing zones, idle time, and
+    driver behaviour from any device, anytime.
+</p>
+
+<div class="service-tags">
+    <span>Real-Time</span>
+    <span>Geofencing</span>
+    <span>Route History</span>
+    <span>SOS Alert</span>
+</div>
+
+                </div>
+
+            </div>
+
+            <!-- FLEET -->
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-premium-card">
+
+                    <div class="service-top">
+
+                        <div class="service-no">03</div>
+
+                        <div class="service-icon">
+                            <i class="bi bi-truck-front-fill"></i>
+                        </div>
+
+                    </div>
+
+                    <h3>Fleet Management</h3>
+
+<p>
+    Unified command centre for your entire fleet — toll reports,
+    GPS alerts, driver scores, fuel analytics, and compliance
+    documents all in one dashboard.
+</p>
+
+<div class="service-tags">
+    <span>Multi-Vehicle</span>
+    <span>Analytics</span>
+    <span>Fuel Tracker</span>
+    <span>Reports</span>
+</div>
+
+                </div>
+
+            </div>
+
+            <!-- AIS140 -->
+
+            <div class="col-md-6 col-lg-4">
+
+                <div class="service-premium-card">
+
+                    <div class="service-top">
+
+                        <div class="service-no">04</div>
+
+                        <div class="service-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                    </div>
+
+                    <h3>AIS 140 Compliance</h3>
+
+<p>
+    MoRTH-mandated AIS 140 certified GPS devices for commercial
+    vehicles, school buses, and taxis. Includes panic button,
+    VLTD integration, and ERSS connectivity.
+</p>
+
+<div class="service-tags">
+    <span>AIS 140</span>
+    <span>Panic Button</span>
+    <span>VLTD</span>
+    <span>MoRTH</span>
+</div>
+
+                </div>
+
+            </div>
+
+            <!-- INSTANT RECHARGE -->
+<div class="col-md-6 col-lg-4">
+    <div class="service-premium-card">
+
+        <div class="service-top">
+            <div class="service-no">05</div>
+
+            <div class="service-icon">
+                <i class="bi bi-lightning-charge-fill"></i>
+            </div>
+        </div>
+
+        <h3>Instant Recharge</h3>
+
+        <p>
+            Top up your FASTag wallet via UPI, Net Banking,
+            or Cards in seconds. Set threshold-based auto-recharge
+            so your vehicle is never blocked at a toll.
+        </p>
+
+        <div class="service-tags">
+            <span>UPI</span>
+            <span>Net Banking</span>
+            <span>Auto-Topup</span>
+            <span>Instant</span>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- 24x7 SUPPORT -->
+<div class="col-md-6 col-lg-4">
+    <div class="service-premium-card">
+
+        <div class="service-top">
+            <div class="service-no">06</div>
+
+            <div class="service-icon">
+                <i class="bi bi-headset"></i>
+            </div>
+        </div>
+
+        <h3>24×7 Support</h3>
+
+        <p>
+            Our dedicated team at Coimbatore resolves toll disputes,
+            device issues, and wallet queries round the clock —
+            via phone, WhatsApp, email, or walk-in.
+        </p>
+
+        <div class="service-tags">
+            <span>Phone</span>
+            <span>WhatsApp</span>
+            <span>Email</span>
+            <span>Walk-In</span>
+        </div>
+
+    </div>
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ═══════════════════ FASTAG ═══════════════════ -->
+
+<section id="fastag-premium">
+
+    <div class="container">
+
+       
+
+        <div class="fastag-header text-center">
+
+            <span class="section-badge">
+                FASTag Services
+            </span>
+
+            <h2 class="fastag-title">
+                ZERO WAIT AT
+                <span>EVERY TOLL</span>
+            </h2>
+
+            <p class="fastag-desc">
+                FASTag is now mandatory for all four-wheelers in India. Rightway makes onboarding effortless — same-day issuance, multi-bank support, and smart auto-recharge so your vehicle never gets flagged at the double-fee lane.
+            </p>
+
+        </div>
+
+        <!-- FASTAG CARD -->
+
+        <div class="fastag-card-wrapper">
+
+            <div class="fastag-card-new">
+
+                <div class="card-top">
+                    <div class="chip-box"></div>
+                    <span class="badge-active-new">● ACTIVE</span>
+                </div>
+
+                <div class="plate-number">
+                    TN 37 AB 5678
+                </div>
+
+                <div class="owner-name">
+                    Anbu Selvam
+                </div>
+
+                <div class="card-details">
+
+                    <div class="detail-row">
+                        <span>Wallet Balance</span>
+                        <strong>₹ 3,200</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Vehicle Class</span>
+                        <strong>Class 4 — Car / Jeep</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Last Toll</span>
+                        <strong>₹ 105 · 2 hrs ago</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Auto-Recharge</span>
+                        <strong class="enabled">Enabled</strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- ANALYTICS -->
+
+        <div class="analytics-grid">
+
+            <div class="analytic-card">
+
+                <div class="analytic-label">
+                    Monthly Toll Spend
+                </div>
+
+                <div class="analytic-value">
+                    ₹ 1,840
+                </div>
+
+                <div class="analytic-change green">
+                    ↓ 12% vs last month
+                </div>
+
+            </div>
+
+            <div class="analytic-card">
+
+                <div class="analytic-label">
+                    Trips This Month
+                </div>
+
+                <div class="analytic-value">
+                    48
+                </div>
+
+                <div class="analytic-change orange">
+                    Avg ₹ 38 per trip
+                </div>
+
+            </div>
+
+            <div class="analytic-card">
+
+                <div class="analytic-label">
+                    Toll Savings (Pass)
+                </div>
+
+                <div class="analytic-value">
+                    ₹ 920
+                </div>
+
+                <div class="analytic-change blue">
+                    vs. cash lane fees
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FEATURES -->
+
+        <div class="fastag-features">
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-check-lg"></i>
+                </div>
+
+                <div>
+                    <h5>Works at 700+ Toll Plazas</h5>
+                    <p>
+                        Accepted at every NHAI toll plaza across the country without exception.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-check-lg"></i>
+                </div>
+
+                <div>
+                    <h5>Same-Day Activation</h5>
+                    <p>
+                        KYC verified and FASTag activated within a few hours of application.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="feature-card">
+
+                <div class="feature-icon">
+                    <i class="bi bi-check-lg"></i>
+                </div>
+
+                <div>
+                    <h5>Real-Time SMS Alerts</h5>
+                    <p>
+                        Instant notification on your phone after every automatic toll deduction.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ═══════════════════ TRACKER FEATURES DEEP-DIVE ═══════════════════ -->
+
+
+<section id="tracker-premium" class="tracker-premium">
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <div class="tracker-header text-center">
+
+            <span class="section-badge">
+                <i class="bi bi-geo-alt-fill me-2"></i>
+                Car GPS Tracker
+            </span>
+
+            <h2 class="tracker-title">
+                ALWAYS KNOW
+                <span>WHERE YOUR CAR IS</span>
+            </h2>
+
+            <p class="tracker-desc">
+                Stay in control with real-time location updates, instant alerts
+                for unusual activity, and complete tracking of your car's movement —
+                ensuring peace of mind wherever you go.
+            </p>
+
+        </div>
+
+        <!-- Features -->
+
+        <div class="row g-4 mb-5">
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-geo-fill"></i></div>
+                    <h3>Location Tracking</h3>
+                    <p>Real-time location via app — always connected.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-hexagon-fill"></i></div>
+                    <h3>Geo-fence Alerts</h3>
+                    <p>Instant alert when your car enters or exits defined zones.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-key-fill"></i></div>
+                    <h3>Ignition Alerts</h3>
+                    <p>Get notified the moment your engine turns on or off.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-slash-circle-fill"></i></div>
+                    <h3>Remote Engine Cut-off</h3>
+                    <p>Disable the engine remotely to help prevent theft.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-exclamation-triangle-fill"></i></div>
+                    <h3>Accident Alerts</h3>
+                    <p>AI-powered impact detection alerts emergency contacts.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-truck-flatbed"></i></div>
+                    <h3>Towing Alerts</h3>
+                    <p>Immediate notification if your car is being towed.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-shield-exclamation"></i></div>
+                    <h3>Tamper Alerts</h3>
+                    <p>Receive alerts if the tracker device is tampered with.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+                <div class="service-premium-card">
+                    <div class="service-icon"><i class="bi bi-speedometer2"></i></div>
+                    <h3>Speed Monitoring</h3>
+                    <p>Detailed speed alerts and driving insight reports.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Product Card -->
+
+        <div class="tracker-product-card">
+
+            <div class="tracker-device">
+                <i class="bi bi-gpu-card"></i>
+            </div>
+
+            <div class="tracker-mrp">
+                MRP ₹6,690.00 (incl. taxes)
+            </div>
+
+            <div class="tracker-price">
+                ₹3,290
+                <span>51% OFF</span>
+            </div>
+
+            <p class="tracker-plan">
+                Car GPS Tracker with Immobilizer · 12-Month Plan Included
+            </p>
+
+            <div class="tracker-buttons">
+                <a href="#contact" class="btn-orange">
+                    Book Your Device
+                </a>
+
+                <a href="#contact" class="btn-dark-custom">
+                    Free Consultation
+                </a>
+            </div>
+
+            <div class="service-tags mt-4">
+                <span>Driving Insights</span>
+                <span>Route History</span>
+                <span>No Wire Cutting</span>
+                <span>Warranty Safe</span>
+            </div>
+
+        </div>
+
+        <!-- Trust Strip -->
+
+        <div class="tracker-trust">
+
+            <div class="trust-item">
+                <strong>5,00,000+</strong>
+                <span>Smart GPS Vehicles</span>
+            </div>
+
+            <div class="trust-item">
+                <i class="bi bi-truck"></i>
+                Free Shipping
+            </div>
+
+            <div class="trust-item">
+                <i class="bi bi-cash-coin"></i>
+                Cash on Delivery
+            </div>
+
+            <div class="trust-item">
+                <i class="bi bi-credit-card"></i>
+                EMI Available
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ═══════════════════ GPS TRACKER FEATURES ═══════════════════ -->
+<section id="tracker-features">
+  <div class="container">
+
+    <div class="text-center section-head">
+      <span class="s-eyebrow">Smart Car Tracking</span>
+<!-- <h2 class="s-title">
+        <span class="pm">PEACE OF MIND,</span><br>
+        <span class="ht">EVERY DRIVE</span>
+      </h2> -->
+
+
+      <h2 class="services-title">
+    PEACE OF MIND <span>EVERY DRIVE</span>
+</h2>
+
+      <p class="section-sub">
+
+        Advanced GPS tracking, safety alerts and driving insights —
+        all from one powerful mobile app.
+      </p>
+    </div>
+
+    <div class="row align-items-center g-5">
+
+      <!-- LEFT SIDE APP -->
+      <div class="col-lg-5">
+
+        <div class="app-mockup">
+
+          <div class="app-top">
+            <span>Rightway GPS</span>
+            <span class="live-status">
+              <span class="live-dot"></span>
+              LIVE
+            </span>
+          </div>
+
+          <div class="stats-grid">
+
+            <div class="stat-box">
+              <h3>62</h3>
+              <span>km/h Speed</span>
+            </div>
+
+            <div class="stat-box">
+              <h3>94%</h3>
+              <span>Drive Score</span>
+            </div>
+
+            <div class="stat-box">
+              <h3>218</h3>
+              <span>KM Today</span>
+            </div>
+
+            <div class="stat-box">
+              <h3>Online</h3>
+              <span>Status</span>
+            </div>
+
+          </div>
+
+          <div class="alerts-title">
+            Recent Alerts
+          </div>
+
+          <div class="alert-card">
+            <i class="bi bi-exclamation-triangle-fill"></i>
+            <div>
+              <h6>Overspeed Alert</h6>
+              <span>82 km/h · NH-544</span>
+            </div>
+          </div>
+
+          <div class="alert-card">
+            <i class="bi bi-geo-alt-fill"></i>
+            <div>
+              <h6>Geo-Fence Entry</h6>
+              <span>Home Zone Activated</span>
+            </div>
+          </div>
+
+          <div class="alert-card">
+            <i class="bi bi-key-fill"></i>
+            <div>
+              <h6>Ignition On</h6>
+              <span>TN 37 AB 5678</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT SIDE FEATURES -->
+      <div class="col-lg-7">
+
+        <div class="feature-grid">
+
+          <div class="feature-card-mini">
+            <div class="feature-icon">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+
+            <h4>Live Tracking</h4>
+
+            <p>
+              Real-time location tracking, geo-fence alerts and route history.
+            </p>
+          </div>
+
+          <div class="feature-card-mini">
+            <div class="feature-icon">
+              <i class="bi bi-shield-check"></i>
+            </div>
+
+            <h4>Safety Alerts</h4>
+
+            <p>
+              Accident alerts, towing detection and tamper notifications.
+            </p>
+          </div>
+
+          <div class="feature-card-mini">
+            <div class="feature-icon">
+              <i class="bi bi-speedometer2"></i>
+            </div>
+
+            <h4>Driver Insights</h4>
+
+            <p>
+              Monitor speed, driving behaviour and trip performance reports.
+            </p>
+          </div>
+
+          <div class="feature-card-mini">
+            <div class="feature-icon">
+              <i class="bi bi-tools"></i>
+            </div>
+
+            <h4>Easy Installation</h4>
+
+            <p>
+              Installed by certified technicians in less than 30 minutes.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ GET TRACKING STEPS ═══════════════════ -->
+
+<section id="get-tracking">
+    <div class="container">
+
+        <div class="text-center mb-5 reveal">
+            <span class="s-eyebrow">Quick Start</span>
+            
+
+
+                         <h2 class="cta-heading">
+      LET'S GET 
+        <span>TRACKING </span>
+        
+      </h2>
+
+
+            <p class="tracking-sub">
+                Up and running in 3 easy steps. No tech know-how required.
+            </p>
+        </div>
+
+        <div class="tracking-flow">
+
+            <div class="tracking-step">
+                <div class="tracking-icon">
+                    <i class="bi bi-cpu-fill"></i>
+                </div>
+
+                <span class="step-no">01</span>
+
+                <h4>Install the Tracker</h4>
+
+                <p>
+                    Our certified technician visits your location and installs
+                    the GPS device — no wire cutting, no hassle.
+                </p>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="tracking-step">
+                <div class="tracking-icon">
+                    <i class="bi bi-phone-fill"></i>
+                </div>
+
+                <span class="step-no">02</span>
+
+                <h4>Get the Rightway App</h4>
+
+                <p>
+                    Download the app on Android or iOS. Smart tracking,
+                    real-time alerts, and full control at your fingertips.
+                </p>
+            </div>
+
+            <div class="flow-line"></div>
+
+            <div class="tracking-step">
+                <div class="tracking-icon">
+                    <i class="bi bi-broadcast-pin"></i>
+                </div>
+
+                <span class="step-no">03</span>
+
+                <h4>Commission & Go Live</h4>
+
+                <p>
+                    Pair your device in the app and go live instantly.
+                    Ride insights, alerts & more — all from your phone.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="tracking-note">
+            <i class="bi bi-shield-check"></i>
+            Connecting the GPS Tracker will
+            <strong>NOT void your car's warranty</strong>
+            — we don't cut any wires.
+        </div>
+
+    </div>
+</section>
+
+<!-- ═══════════════════ SUBSCRIPTION PLANS ═══════════════════ -->
+<section id="tracker-plans">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="s-eyebrow">Subscription Plans</span>
+            <h2 class="services-title">
+    CONTACT <span>RIGHTWAY</span>
+</h2>
+      <p class="plan-subtitle">
+        Both plans include the GPS device. Select the package that fits your needs.
+      </p>
+    </div>
+
+    <div class="row justify-content-center g-4">
+
+      <!-- BASIC -->
+      <div class="col-lg-4 col-md-6">
+        <div class="modern-plan-card">
+
+          <span class="plan-tag">Basic</span>
+
+          <h3>CAR PRO</h3>
+
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> SMS Alerts</li>
+            <li><i class="bi bi-check-circle-fill"></i> 2 App Users</li>
+            <li><i class="bi bi-check-circle-fill"></i> 6 Months History</li>
+            <li><i class="bi bi-check-circle-fill"></i> 2 Geo-fence Zones</li>
+          </ul>
+
+          <a href="#contact" class="plan-btn-modern">
+            Get CAR PRO
+          </a>
+
+        </div>
+      </div>
+
+      <!-- PREMIUM -->
+      <div class="col-lg-4 col-md-6">
+        <div class="modern-plan-card featured">
+
+          <span class="plan-tag premium">
+            MOST POPULAR
+          </span>
+
+          <h3>CAR PRO+</h3>
+
+          <ul>
+            <li><i class="bi bi-check-circle-fill"></i> SMS + Call Alerts</li>
+            <li><i class="bi bi-check-circle-fill"></i> 5 App Users</li>
+            <li><i class="bi bi-check-circle-fill"></i> 12 Months History</li>
+            <li><i class="bi bi-check-circle-fill"></i> 10 Geo-fence Zones</li>
+          </ul>
+
+          <a href="#contact" class="plan-btn-modern">
+            Get CAR PRO+
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- PRODUCT HIGHLIGHT -->
+
+    <div class="tracker-offer mt-5">
+
+      <div>
+        <span class="offer-label">Featured Device</span>
+
+        <h4>Car GPS Tracker with Immobilizer</h4>
+
+        <p>CAR PRO+ Subscription Included</p>
+      </div>
+
+      <div class="offer-price">
+
+        <small>MRP ₹6,690</small>
+
+        <div class="price">₹3,290</div>
+
+        <span class="offer-badge">
+          51% OFF
+        </span>
+
+      </div>
+
+      <a href="#contact" class="offer-btn">
+        Order Now
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ HOW IT WORKS ═══════════════════ -->
+<section id="how">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="s-eyebrow">Process</span>
+      
+
+
+
+             <h2 class="cta-heading">
+      HOW IT
+        <span>WORKS</span>
+        
+      </h2>
+    </div>
+
+    <div class="row align-items-center g-5">
+
+      <!-- TIMELINE -->
+
+      <div class="col-lg-6">
+
+        <div class="timeline-item">
+          <div class="timeline-num">01</div>
+          <div>
+            <h5>Choose Your Service</h5>
+            <p>FASTag, GPS installation, AIS 140 compliance or fleet tracking.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-num">02</div>
+          <div>
+            <h5>Submit KYC Documents</h5>
+            <p>Quick Aadhaar, RC and identity verification process.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-num">03</div>
+          <div>
+            <h5>Activate & Go Live</h5>
+            <p>Device installed and activated immediately.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-num">04</div>
+          <div>
+            <h5>Monitor & Manage</h5>
+            <p>Track vehicles, alerts and reports from your mobile.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- GPS DEMO CARD -->
+
+      <div class="col-lg-6">
+
+        <div class="gps-demo-card">
+
+          <div class="gps-top">
+            <span class="live-dot"></span>
+            LIVE GPS TRACKING
+          </div>
+
+          <div class="gps-map-icon">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+
+          <div class="gps-stats">
+
+            <div class="gps-stat">
+              <span>Speed</span>
+              <strong>62 km/h</strong>
+            </div>
+
+            <div class="gps-stat">
+              <span>Status</span>
+              <strong class="online">Online</strong>
+            </div>
+
+            <div class="gps-stat">
+              <span>Distance</span>
+              <strong>218 km</strong>
+            </div>
+
+            <div class="gps-stat">
+              <span>Vehicle</span>
+              <strong>TN-37-AB-56</strong>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ WHY RIGHTWAY ═══════════════════ -->
+<section id="why">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="s-eyebrow">Our Advantage</span>
+         <h2 class="services-title">
+   WHY <span>RIGHTWAY</span>
+</h2>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-award-fill"></i>
+          <h5>Certified & Authorized</h5>
+          <p>Official NETC FASTag issuer and AIS 140 certified GPS provider.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-clock-fill"></i>
+          <h5>Same-Day Service</h5>
+          <p>FASTag activation and GPS installation completed quickly.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-shield-lock-fill"></i>
+          <h5>Secure Platform</h5>
+          <p>Protected transactions and encrypted vehicle data.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-people-fill"></i>
+          <h5>Fleet Specialists</h5>
+          <p>Dedicated support for commercial fleet operators.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-graph-up-arrow"></i>
+          <h5>Smart Analytics</h5>
+          <p>Track fuel, speed, routes and driver performance.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="adv-card">
+          <i class="bi bi-geo-fill"></i>
+          <h5>Tamil Nadu Coverage</h5>
+          <p>Complete support across Tamil Nadu and India.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ TESTIMONIALS ═══════════════════ -->
+<section id="testimonials">
+  <div class="container">
+
+    <div class="text-center mb-5">
+      <span class="s-eyebrow">Trusted By</span>
+      <h2 class="s-title">
+        WHAT CLIENTS <span class="hg">SAY</span>
+      </h2>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-lg-4">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            FASTag was activated in under 3 hours. Auto recharge works perfectly and toll payments are effortless.
+          </p>
+
+          <div class="review-user">
+            <div class="review-avatar">R</div>
+            <div>
+              <h6>Ramesh Kumar</h6>
+              <span>Car Owner</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="review-card featured-review">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            Managing 80 trucks became simple. Live tracking and alerts help us monitor every vehicle.
+          </p>
+
+          <div class="review-user">
+            <div class="review-avatar">P</div>
+            <div>
+              <h6>Pradeep Logistics</h6>
+              <span>Fleet Manager</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-4">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>
+            School buses are now visible live to parents. Installation and support were excellent.
+          </p>
+
+          <div class="review-user">
+            <div class="review-avatar">S</div>
+            <div>
+              <h6>Sathya Vidyalaya</h6>
+              <span>School Administrator</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══════════════════ GALLERY ═══════════════════ -->
+<section id="gallery" style="background:var(--body-bg);padding:100px 0;">
+  <div class="container">
+    <div class="text-center mb-5 reveal vis">
+      <span class="s-eyebrow">Our Products &amp; Work</span>
+
+               <h2 class="services-title">
+   PHOTO <span>GALLERY</span>
+</h2>
+      <p class="mt-3" style="font-family:var(--ss3);font-size:0.97rem;font-weight:400;color:var(--muted);max-width:510px;margin:0.75rem auto 0;line-height:1.75;">Real devices, real installations, real results — from GPS trackers to FASTag solutions.</p>
+    </div>
+    <div class="d-flex justify-content-center flex-wrap gap-2 mb-5" id="gallery-tabs">
+      <button class="gallery-tab active" data-cat="All"><i class="bi bi-grid-fill me-1"></i> All</button>
+     
+      <button class="gallery-tab" data-cat="FASTag"><i class="bi bi-credit-card-2-front-fill me-1"></i> FASTag</button>
+    </div>
+    <div id="gallery-grid" class="row g-3"><div class="col-6 col-md-4 col-lg-3 g-item" style="animation-delay: 0ms;"><img src="images/image7.jpeg" alt="FASTag Image 1" loading="lazy"><div class="g-item-label"><span style="color:var(--dark);">FASTag Image 1</span><span class="g-item-cat">FASTag</span></div></div><div class="col-6 col-md-4 col-lg-3 g-item" style="animation-delay: 55ms;"><img src="images/image2.png" alt="FASTag Image 2" loading="lazy"><div class="g-item-label"><span style="color:var(--dark);">FASTag Image 2</span><span class="g-item-cat">FASTag</span></div></div><div class="col-6 col-md-4 col-lg-3 g-item" style="animation-delay: 110ms;"><img src="images/image3.png" alt="FASTag Image 3" loading="lazy"><div class="g-item-label"><span style="color:var(--dark);">FASTag Image 3</span><span class="g-item-cat">FASTag</span></div></div><div class="col-6 col-md-4 col-lg-3 g-item" style="animation-delay: 165ms;"><img src="images/image7.png" alt="FASTag Image 4" loading="lazy"><div class="g-item-label"><span style="color:var(--dark);">FASTag Image 4</span><span class="g-item-cat">FASTag</span></div></div></div>
+    <div id="gallery-lightbox" style="display:none;position:fixed;inset:0;z-index:9999;background:rgba(14,42,51,0.97);align-items:center;justify-content:center;flex-direction:column;">
+      <button id="lb-close" style="position:absolute;top:1.5rem;right:1.5rem;background:rgba(122,218,165,0.15);border:1px solid rgba(122,218,165,0.3);color:#7ADAA5;width:44px;height:44px;border-radius:50%;font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;"><i class="bi bi-x-lg"></i></button>
+      <button id="lb-prev" style="position:absolute;left:1.5rem;top:50%;transform:translateY(-50%);background:rgba(122,218,165,0.15);border:1px solid rgba(122,218,165,0.3);color:#7ADAA5;width:52px;height:52px;border-radius:50%;font-size:1.5rem;cursor:pointer;display:flex;align-items:center;justify-content:center;"><i class="bi bi-chevron-left"></i></button>
+      <button id="lb-next" style="position:absolute;right:1.5rem;top:50%;transform:translateY(-50%);background:rgba(122,218,165,0.15);border:1px solid rgba(122,218,165,0.3);color:#7ADAA5;width:52px;height:52px;border-radius:50%;font-size:1.5rem;cursor:pointer;display:flex;align-items:center;justify-content:center;"><i class="bi bi-chevron-right"></i></button>
+      <img id="lb-img" src="" alt="" style="max-width:88vw;max-height:78vh;object-fit:contain;border-radius:14px;box-shadow:0 32px 80px rgba(0,0,0,0.5);">
+      <div id="lb-caption" style="margin-top:1.2rem;font-family:'Source Sans 3',sans-serif;font-size:0.82rem;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:rgba(122,218,165,0.8);"></div>
+      <div id="lb-counter" style="margin-top:0.35rem;font-family:'Source Sans 3',sans-serif;font-size:0.65rem;color:rgba(255,255,255,0.3);letter-spacing:1px;"></div>
+    </div>
+  </div>
+</section>
+<style>
+
+</style>
+<script>
+const galleryImages = [
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "FASTag Installation",
+    src: "images/image.png"
+  },
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "Vehicle Registration",
+    src: "images/image2.png"
+  },
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "FASTag Activation",
+    src: "images/image3.png"
+  },
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "Customer Support",
+    src: "images/image7.png"
+  },
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "GPS Tracker Installation",
+    src: "images/image1.png"
+  },
+  {
+    type: "image",
+    cat: "FASTag",
+    title: "Rightway Service Center",
+    src: "images/image6.png"
+  }
+];
+(function(){
+  var tabs=document.querySelectorAll('.gallery-tab');
+  var grid=document.getElementById('gallery-grid');
+  var lb=document.getElementById('gallery-lightbox');
+  var lbImg=document.getElementById('lb-img');
+  var lbCaption=document.getElementById('lb-caption');
+  var lbCounter=document.getElementById('lb-counter');
+  var filteredImages=[];
+  var currentIdx=0;
+  function renderGallery(cat){
+    filteredImages=cat==='All'?galleryImages.filter(Boolean):galleryImages.filter(function(i){return i && i.cat===cat;});
+    grid.innerHTML='';
+    filteredImages.forEach(function(img,idx){
+      if(!img) return;
+      var col=document.createElement('div');
+      col.className='col-6 col-md-4 col-lg-4 g-item';
+      col.style.animationDelay=(idx*55)+'ms';
+      var title=img.title.length>24?img.title.slice(0,24)+'...':img.title;
+      var catShort=img.cat.split(' ')[0];
+      var mediaHTML;
+      if (img.type === "video") {
+        mediaHTML = `<video src="${img.src}" muted controls style="width:100%;height:220px;object-fit:cover;border-radius:14px;"></video>`;
+      } else {
+        mediaHTML = `<img src="${img.src}" alt="${img.title}" loading="lazy" />`;
+      }
+      col.innerHTML = mediaHTML + `<div class="g-item-label"><span style="color:var(--dark);">${title}</span><span class="g-item-cat">${catShort}</span></div>`;
+      col.addEventListener('click', function(e){
+        if (img.type === "video") return;
+        openLightbox(idx);
+      });
+      grid.appendChild(col);
+    });
+  }
+  function openLightbox(idx){
+    currentIdx = idx;
+    var img = filteredImages[idx];
+    var oldVideo = lb.querySelector("video");
+    if (oldVideo) oldVideo.remove();
+    if (img.type === "video") {
+      lbImg.style.display = "none";
+      var video = document.createElement("video");
+      video.src = img.src;
+      video.controls = true;
+      video.autoplay = true;
+      video.style.maxWidth = "88vw";
+      video.style.maxHeight = "78vh";
+      video.style.borderRadius = "14px";
+      lb.appendChild(video);
+    } else {
+      lbImg.style.display = "block";
+      lbImg.src = img.src;
+    }
+    lbCaption.textContent = img.title;
+    lbCounter.textContent = (idx+1)+' / '+filteredImages.length;
+    lb.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  document.getElementById('lb-close').addEventListener('click',function(){lb.style.display='none';document.body.style.overflow='';});
+  document.getElementById('lb-prev').addEventListener('click',function(){openLightbox((currentIdx-1+filteredImages.length)%filteredImages.length);});
+  document.getElementById('lb-next').addEventListener('click',function(){openLightbox((currentIdx+1)%filteredImages.length);});
+  lb.addEventListener('click',function(e){if(e.target===lb){lb.style.display='none';document.body.style.overflow='';}});
+  document.addEventListener('keydown',function(e){
+    if(lb.style.display!=='flex')return;
+    if(e.key==='Escape'){lb.style.display='none';document.body.style.overflow='';}
+    if(e.key==='ArrowLeft')openLightbox((currentIdx-1+filteredImages.length)%filteredImages.length);
+    if(e.key==='ArrowRight')openLightbox((currentIdx+1)%filteredImages.length);
+  });
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');});
+      tab.classList.add('active');
+      renderGallery(tab.dataset.cat);
+    });
+  });
+  renderGallery('All');
+})();
+</script>
+
+<!-- ═══════════════════ CTA ═══════════════════ -->
+
+<section id="cta" class="cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+
+      <span class="cta-tag">
+        <i class="bi bi-lightning-charge-fill"></i>
+        Ready To Start?
+      </span>
+
+      <h2 class="cta-heading">
+        GET ON THE
+        <span>RIGHTWAY</span>
+        TODAY
+      </h2>
+
+      <p class="cta-text">
+        Join thousands of drivers and fleet operators who trust Rightway
+        for FASTag and GPS solutions across Tamil Nadu.
+      </p>
+
+      <div class="cta-buttons">
+        <a href="#contact" class="btn-primary-main">
+          Apply for FASTag
+        </a>
+
+        <a href="#contact" class="btn-ghost-main">
+          Get GPS Device
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ═══════════════════ CONTACT ═══════════════════ -->
+<section id="contact" class="contact-section">
+  <div class="container">
+
+    <div class="text-center mb-5 reveal">
+      <span class="s-eyebrow">Get In Touch</span>
+      <div class="s-title">
+        CONTACT <span class="ht">RIGHTWAY</span>
+      </div>
+    </div>
+
+    <div class="contact-wrapper">
+
+      <!-- LEFT -->
+      <div class="contact-info reveal">
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+
+          <div>
+            <div class="contact-label">Phone / WhatsApp</div>
+            <a href="tel:+918300355900" class="contact-value">
+              +91 83003 55900
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+
+          <div>
+            <div class="contact-label">Email Address</div>
+            <a href="mailto:gowithrightway@gmail.com" class="contact-value">
+              gowithrightway@gmail.com
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+
+          <div>
+            <div class="contact-label">Office Address</div>
+            <div class="contact-value">
+              34, Thaskant Nagar,<br>
+     Goldwin Civil Aero post ,<br>
+     Coimbatore 641014
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">
+            <i class="bi bi-clock-fill"></i>
+          </div>
+
+          <div>
+            <div class="contact-label">Working Hours</div>
+            <div class="contact-value">
+              Mon - Sat : 9 AM - 7 PM
+            </div>
+          </div>
+        </div>
+
+
+
+        <!-- LOCATION MAP -->
+<div class="contact-map-card">
+  <div class="contact-map-header">
+    <i class="bi bi-geo-alt-fill"></i>
+    <span>Our Location</span>
+  </div>
+
+<iframe src="https://www.google.com/maps/embed?pb=!4v1782206755798!6m8!1m7!1swjnLuO-avjj1nelU9leGbg!2m2!1d11.04381673594083!2d77.0500334184538!3f211.78!4f-0.060000000000002274!5f0.4000000000000002" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+  <div class="location-address">
+    34, Thaskant Nagar,<br>
+     Goldwin Civil Aero post ,<br>
+     Coimbatore 641014
+  </div>
+</div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="contact-form-box reveal">
+<form id="contactForm">
+        <div class="row g-3">
+
+          <div class="col-md-6">
+            <input type="text" id="name" class="form-field" placeholder="Full Name">
+
+
+          </div>
+
+          <div class="col-md-6">
+          <input type="tel" id="phone" class="form-field" placeholder="Phone Number">
+
+          
+          </div>
+
+          <div class="col-md-6">
+           <input type="email" id="email" class="form-field" placeholder="Email Address">
+          </div>
+
+          <div class="col-md-6">
+           <select id="service" class="form-field">
+              <option>Select Service</option>
+              <option>VEHICLE INSURANCE (TWO FOUR WHEELER)</option>
+              <option>COMMERCIAL VEHICLE INSURANCE</option>
+              <option>T- BOARD CAR SURANCE(3, MONTH & 6, MONTH)</option>
+              <option>HEALTH INSURANCE</option>
+              <option>VENICLE PERMIT (ON-LINE)</option>
+              <option>LIC</option>
+              <option>GPS</option>
+              <option>FASTAG</option>
+              <option>PAN CARD</option>
+              <option>DUPLICATE DRIVING LICENCES (DL) APPALY</option>
+              <option>
+DUPLICATE REGISTRATION CERTIFICATE (RC-BOOK) APPALY</option>
+  <option>ON-LICE TICKET BOOKING (BUS, TRAIN)</option>
+    <option>OTHERS</option>
+
+              
+            </select>
+          </div>
+
+          <div class="col-12">
+            <textarea
+    id="message"
+    class="form-field"
+    rows="5"
+    placeholder="Tell us your requirement..."></textarea>
+          </div>
+
+          <div class="col-12">
+           <button type="submit" class="contact-btn">
+    Send Enquiry
+    <i class="bi bi-arrow-right"></i>
+</button>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+</form>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ═══════════════════ -->
+<footer class="footer-section">
+
+  <div class="container">
+
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand-col">
+
+        <div class="footer-logo">
+          <span>R</span>IGHTWAY
+        </div>
+
+        <p class="footer-desc">
+          Empowering smarter journeys through seamless FASTag services
+          and intelligent GPS tracking solutions across Tamil Nadu.
+        </p>
+
+        <div class="footer-social">
+
+          <a href="https://wa.me/+918300355900">
+            <i class="bi bi-whatsapp"></i>
+          </a>
+
+          <a href="mailto:gowithrightway@gmail.com">
+            <i class="bi bi-envelope-fill"></i>
+          </a>
+
+          <a href="tel:+918300355900">
+            <i class="bi bi-telephone-fill"></i>
+          </a>
+
+          <a href="https://www.instagram.com/rightway_fastag?igsh=MWgzbjh3aTBkZ2JwNA==">
+            <i class="bi bi-instagram"></i>
+          </a>
+
+          <a href="https://www.facebook.com/share/1PYxo4bmpm/">
+            <i class="bi bi-facebook"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- Services -->
+      <div>
+
+        <h4 class="footer-title">
+          Services
+        </h4>
+
+        <a href="#services" class="footer-link">
+          FASTag Issuance
+        </a>
+
+        <a href="#services" class="footer-link">
+          FASTag Recharge
+        </a>
+
+        <a href="#services" class="footer-link">
+          GPS Tracking
+        </a>
+
+        <a href="#services" class="footer-link">
+          Fleet Management
+        </a>
+
+        <a href="#services" class="footer-link">
+          AIS 140 GPS
+        </a>
+
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+
+        <h4 class="footer-title">
+          Quick Links
+        </h4>
+
+        <a href="#how" class="footer-link">
+          How It Works
+        </a>
+
+        <a href="#why" class="footer-link">
+          Why Rightway
+        </a>
+
+        <a href="#gallery" class="footer-link">
+          Gallery
+        </a>
+
+        <a href="#contact" class="footer-link">
+          Contact
+        </a>
+
+      </div>
+
+      <!-- Contact -->
+      <div>
+
+        <h4 class="footer-title">
+          Contact
+        </h4>
+
+        <p class="footer-contact">
+          <i class="bi bi-telephone-fill"></i>
+          +91 83003 55900
+        </p>
+
+        <p class="footer-contact">
+          <i class="bi bi-envelope-fill"></i>
+          gowithrightway@gmail.com
+        </p>
+
+        <p class="footer-contact">
+          <i class="bi bi-geo-alt-fill"></i>
+          MGR Nagar, Civil Aerodrome Post,
+          Coimbatore - 641014
+        </p>
+
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+      <span>
+        © 2026 Rightway Services. All Rights Reserved.
+      </span>
+
+      <div class="footer-policy">
+
+        <a href="#">
+          Privacy Policy
+        </a>
+
+        <a href="#">
+          Terms & Conditions
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const revealEls=document.querySelectorAll('.reveal');
+  const revealObs=new IntersectionObserver((entries)=>{entries.forEach((entry,i)=>{if(entry.isIntersecting){setTimeout(()=>entry.target.classList.add('vis'),i*90);revealObs.unobserve(entry.target);}});},{threshold:0.08});
+  revealEls.forEach(el=>revealObs.observe(el));
+  const sections=document.querySelectorAll('section[id]');
+  const navLinks=document.querySelectorAll('.nav-link-c');
+window.addEventListener('scroll',()=>{let current='';sections.forEach(s=>{if(window.scrollY>=s.offsetTop-110)current=s.id;});navLinks.forEach(l=>{const href=l.getAttribute('href');l.style.color=href && href==='#'+current?'var(--mint)':'';});});
+</script>
+
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const phone = document.getElementById("phone").value;
+    const email = document.getElementById("email").value;
+    const service = document.getElementById("service").value;
+    const message = document.getElementById("message").value;
+
+    const whatsappNumber = "8300355900";
+
+    const whatsappMessage =
+`*New Enquiry - Rightway*
+
+👤 Name: ${name}
+📞 Phone: ${phone}
+📧 Email: ${email}
+🛠 Service: ${service}
+
+📝 Requirement:
+${message}`;
+
+    const url =
+      `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
+
+    window.open(url, "_blank");
+});
+</script>
+
+
+
+</body></html>
